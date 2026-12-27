@@ -1,0 +1,5085 @@
+[
+  {
+    "id": "1107",
+    "title": "Mobility Learning in Microgravity: AR-guided Spacewalk Exploration for Education and Spatial Cognition",
+    "authors": [
+      "Yonghao Chen",
+      "Xiaojiao Chen",
+      "Yu Tian",
+      "Zaifeng Gao",
+      "Chunhui Wang"
+    ],
+    "session": "XR Learning",
+    "code": "PS1",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00054",
+    "affiliations": [
+      "Zhejiang University",
+      "China Astronaut Research and Training Center"
+    ]
+  },
+  {
+    "id": "1129",
+    "title": "Olfactory Context Cues for Procedural Skill Transfer from Digital Twin-Based Mixed Reality to Real-World Execution",
+    "authors": [
+      "Mengting Lai",
+      "Xiaoxuan Zhao",
+      "Wen Li",
+      "Shirin Hajahmadi",
+      "Pasquale Cascarano",
+      "Gustavo Marfia"
+    ],
+    "session": "XR Learning",
+    "code": "PS1",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a1",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747511",
+    "affiliations": [
+      "University of Bologna"
+    ]
+  },
+  {
+    "id": "1328",
+    "title": "The Importance of Pedagogical Agent Design in Gamified Immersive Virtual Reality for Vocational Education and Training",
+    "authors": [
+      "Enricoandrea Laviola",
+      "Antonio Uva",
+      "Michele Gattullo"
+    ],
+    "session": "XR Learning",
+    "code": "PS1",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747505",
+    "affiliations": [
+      "Polytechnic University of Bari"
+    ]
+  },
+  {
+    "id": "2051",
+    "title": "Exploring Effects of Physical and Cognitive Demands: Simulating AR-based Real-world Situations for Procedural Tasking in UH-60 Helicopters",
+    "authors": [
+      "Jacob Belga",
+      "Ryan McKendrick",
+      "Molly Kluck",
+      "Ryan P. McMahan",
+      "Joseph LaViola"
+    ],
+    "session": "XR Learning",
+    "code": "PS1",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00070",
+    "affiliations": [
+      "University of Central Florida",
+      "Northrop Grumman",
+      "Virginia Tech"
+    ]
+  },
+  {
+    "id": "1902",
+    "title": "Who Feels the Crowd? Predicting Individual Cognitive Load Sensitivity to Virtual Crowds",
+    "authors": [
+      "Fatema Rahimi",
+      "Jalal Safari Bazargani",
+      "Abolghasem Sadeghi-Niaraki",
+      "Soo-Mi Choi"
+    ],
+    "session": "Crowd Interaction",
+    "code": "PS2",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00067",
+    "affiliations": [
+      "XR Research Center, Sejong University"
+    ]
+  },
+  {
+    "id": "1909",
+    "title": "Asymmetric Interaction in VR Game Live Streaming: Effects of Identity and Device on Audience Experience and Collaborative Efficiency",
+    "authors": [
+      "Chong Cao",
+      "Zhaoyi He"
+    ],
+    "session": "Crowd Interaction",
+    "code": "PS2",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747429",
+    "affiliations": [
+      "Beihang University"
+    ]
+  },
+  {
+    "id": "1928",
+    "title": "NPCRadar: NPC-Centered VR Multi-User Crowd Forecasting",
+    "authors": [
+      "Yuan Yu",
+      "Chunlei Xu",
+      "Jiayi Wu",
+      "Yu Cao",
+      "Boon Giin Lee"
+    ],
+    "session": "Crowd Interaction",
+    "code": "PS2",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a2",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747497",
+    "affiliations": [
+      "University of Nottingham Ningbo China",
+      "Vieta Group",
+      "University of the Arts London",
+      "Saint Francis University"
+    ]
+  },
+  {
+    "id": "1969",
+    "title": "Psychophysiological Effects of Violent and Non-Violent Crowd Behavior Simulation in Immersive and Non-Immersive VR",
+    "authors": [
+      "Massimiliano Pascoli",
+      "Fabio Buttussi",
+      "Luca Chittaro"
+    ],
+    "session": "Crowd Interaction",
+    "code": "PS2",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747472",
+    "affiliations": [
+      "University of Udine"
+    ]
+  },
+  {
+    "id": "1370",
+    "title": "One Finger Warrior: Thumb-to-Index Finger Interaction Technique for Mobile Use",
+    "authors": [
+      "Omang Baheti",
+      "Shariff Faleel",
+      "Rishav Banerjee",
+      "Pourang Irani",
+      "Khalad Hasan"
+    ],
+    "session": "Finger Touch Input",
+    "code": "PS3",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a3",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3748839",
+    "affiliations": [
+      "University of British Columbia (Okanagan)"
+    ]
+  },
+  {
+    "id": "1680",
+    "title": "GeoCtrl: Finger-based Geometric Mapping and Speed-Adaptive Gain for In-Hand Object Rotation in AR/VR",
+    "authors": [
+      "Seo Young Oh",
+      "Taejun Son",
+      "Juyoung Lee",
+      "Sang Ho Yoon",
+      "Woontack Woo"
+    ],
+    "session": "Finger Touch Input",
+    "code": "PS3",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00063",
+    "affiliations": [
+      "KAIST UVR Lab"
+    ]
+  },
+  {
+    "id": "1722",
+    "title": "Effects of Spatial Constraint on Bare-Hand Logographic Character Handwriting Performance in Virtual Reality",
+    "authors": [
+      "Xinru Cheng",
+      "Yining Zhang",
+      "Yushi Wei",
+      "Rui Jiang",
+      "Preben Hansen",
+      "Hai-Ning Liang"
+    ],
+    "session": "Finger Touch Input",
+    "code": "PS3",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747439",
+    "affiliations": [
+      "Computational Media and Arts Thrust, The Hong Kong University of Science and Technology (Guangzhou)",
+      "Peking University",
+      "Beijing University of Chemical Technology",
+      "Stockholm University"
+    ]
+  },
+  {
+    "id": "1818",
+    "title": "Tactile Search: Enhancing Targeting in 3D Space",
+    "authors": [
+      "Amber Maimon",
+      "Iddo Wald",
+      "Jonas Keppel",
+      "Eunhee Chang",
+      "Yoshifumi Kitamura",
+      "Stefan Schneegass",
+      "Rainer Malaka",
+      "Donald Degraen"
+    ],
+    "session": "Finger Touch Input",
+    "code": "PS3",
+    "date": "2026-10-07",
+    "time": "11:15–12:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1a3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00050",
+    "affiliations": [
+      "University of Canterbury",
+      "University of Bremen",
+      "University of Duisburg-Essen",
+      "Tohoku University"
+    ]
+  },
+  {
+    "id": "1008",
+    "title": "Mix3R: Zero-shot Interactive 3D Scene Reconstruction from a Single Image in Mixed Reality",
+    "authors": [
+      "Seok-Young Kim",
+      "Dooyoung Kim",
+      "Taejun Son",
+      "Young Bin Kim",
+      "Woojin Cho",
+      "Woontack Woo"
+    ],
+    "session": "Scene Reconstruction",
+    "code": "PS4",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747462",
+    "affiliations": [
+      "KAIST UVR Lab.",
+      "La Trobe University",
+      "KAIST KI-ITC PMRC",
+      "KAIST UVR Lab and KAIST KI-ITC ARRC"
+    ]
+  },
+  {
+    "id": "1744",
+    "title": "MR-Compare: A Mixed-Reality Framework for Spatially Grounded Visual Comparison of 3D Gaussian Splatting and Mesh Reconstructions with the Physical Environment",
+    "authors": [
+      "Changrui Zhu",
+      "Ernst Kruijff",
+      "Pengju Zhang",
+      "Simon Julier"
+    ],
+    "session": "Scene Reconstruction",
+    "code": "PS4",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747508",
+    "affiliations": [
+      "University College London (UCL)",
+      "Bonn-Rhein-Sieg University of Applied Sciences"
+    ]
+  },
+  {
+    "id": "1878",
+    "title": "SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes",
+    "authors": [
+      "Suji Kang",
+      "Seok-Young Kim",
+      "Young Bin Kim",
+      "Taewook Ha",
+      "Dieter Schmalstieg",
+      "Shohei Mori",
+      "Woontack Woo"
+    ],
+    "session": "Scene Reconstruction",
+    "code": "PS4",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00076",
+    "affiliations": [
+      "KAIST UVR Lab",
+      "University of Stuttgart",
+      "KAIST UVR Lab, KAIST KI-ITC ARRC"
+    ]
+  },
+  {
+    "id": "TVCG-3698654",
+    "title": "Semantic Scene Graphs for Creating a Localization-Ready Internet of Things",
+    "authors": [
+      "Jan Kolberg",
+      "Michael Pabst",
+      "Verena Biener",
+      "Shohei Mori",
+      "Dieter Schmalstieg"
+    ],
+    "session": "Scene Reconstruction",
+    "code": "PS4",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b1",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3698654",
+    "affiliations": [
+      "VISUS, University of Stuttgart, Stuttgart, Germany"
+    ]
+  },
+  {
+    "id": "1322",
+    "title": "Direction-Aware 3D Haptic Retargeting in VR",
+    "authors": [
+      "Zhikai Wen",
+      "Jian Wu",
+      "Runze Fan",
+      "Sio Kei Im",
+      "Lili Wang"
+    ],
+    "session": "Haptic Interaction",
+    "code": "PS5",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00077",
+    "affiliations": [
+      "Beihang University",
+      "Macao Polytechnic University"
+    ]
+  },
+  {
+    "id": "1525",
+    "title": "Shaping Redirected Walking with Ankle-Based Vibrotactile Feedback",
+    "authors": [
+      "Premankur Banerjee",
+      "Nan Li",
+      "JIAXUAN WANG",
+      "Heather Culbertson"
+    ],
+    "session": "Haptic Interaction",
+    "code": "PS5",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747521",
+    "affiliations": [
+      "Viterbi School of Engineering, University of Southern California"
+    ]
+  },
+  {
+    "id": "1939",
+    "title": "Look Forward, Walk Naturally: Effects of an Extended Downward Field of View on Posture and Immersion in Virtual Stair Walking",
+    "authors": [
+      "Yusuke Arikawa",
+      "Kizashi Nakano",
+      "Keigo Matsumoto",
+      "Takuji Narumi"
+    ],
+    "session": "Haptic Interaction",
+    "code": "PS5",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00068",
+    "affiliations": [
+      "The University of Tokyo",
+      "University of Tsukuba"
+    ]
+  },
+  {
+    "id": "TVCG-3664327",
+    "title": "Discrete Virtual Rotation in Pointing vs. Leaning-Directed Steering Interfaces: A Uni vs. Bimanual Perspective",
+    "authors": [
+      "Daniel Zielasko",
+      "Maximilian Späth",
+      "Matthias Wölwer"
+    ],
+    "session": "Haptic Interaction",
+    "code": "PS5",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b2",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3664327",
+    "affiliations": [
+      "Technical University of Denmark, Lyngby, Denmark"
+    ]
+  },
+  {
+    "id": "1011",
+    "title": "The Impact of Point-Cloud Rendering on User Perceptions of Human- and AI-Controlled Avatar Embodiment",
+    "authors": [
+      "Tianyu Song",
+      "Baran Gürsoy",
+      "Felix Pabst",
+      "Ulrich Eck",
+      "Nassir Navab"
+    ],
+    "session": "Avatar Identity",
+    "code": "PS6",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747541",
+    "affiliations": [
+      "Technical University of Munich"
+    ]
+  },
+  {
+    "id": "1078",
+    "title": "When Avatars Get Under the Skin: Exploring Relationships between Neuroticism, Avatar Perceptual Features and Physiological Responses across Emotional Virtual Environments",
+    "authors": [
+      "Tarini Sehgal",
+      "Daniel Ledger",
+      "Crescent Jicol",
+      "Michael Proulx",
+      "Christof Lutteroth",
+      "Eamonn O'Neill",
+      "Anca Salagean"
+    ],
+    "session": "Avatar Identity",
+    "code": "PS6",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747493",
+    "affiliations": [
+      "University of Bath",
+      "University of Bath, and the Bath Institute for the Augmented Human."
+    ]
+  },
+  {
+    "id": "1090",
+    "title": "Doppelgänger with Character: Effects of Self-similarity and Persona Valence on VR Conversation",
+    "authors": [
+      "Siqi Guo",
+      "Fengze Zhang",
+      "Christos Mousas"
+    ],
+    "session": "Avatar Identity",
+    "code": "PS6",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00025",
+    "affiliations": [
+      "Purdue University"
+    ]
+  },
+  {
+    "id": "2031",
+    "title": "Shape-shifter avatar: How to embody a constantly-changing virtual body?",
+    "authors": [
+      "Shuto Takashita",
+      "Ferran Argelaguet Sanz",
+      "Anatole Lécuyer",
+      "Masahiko Inami"
+    ],
+    "session": "Avatar Identity",
+    "code": "PS6",
+    "date": "2026-10-07",
+    "time": "11:45–12:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1b3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00034",
+    "affiliations": [
+      "The University of Tokyo",
+      "Inria, Univ. Rennes, CNRS, IRISA"
+    ]
+  },
+  {
+    "id": "1366",
+    "title": "Learning Visual and Motion Aware 3D Model Representations for Semantic Retrieval",
+    "authors": [
+      "Sruti Srinidhi",
+      "Anthony Rowe"
+    ],
+    "session": "3D Asset Modeling",
+    "code": "PS7",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3748829",
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Electrical and Computer Engineering, Carnegie Mellon University and Bosch Research"
+    ]
+  },
+  {
+    "id": "1681",
+    "title": "AtlasLC: Local-Competition Pruning and Deterministic Atlas Packing for Deployment-Aware Object-Centric 3D Gaussian Splatting",
+    "authors": [
+      "ByungHyun Kim",
+      "Jinwoo Jeon",
+      "Woontack Woo"
+    ],
+    "session": "3D Asset Modeling",
+    "code": "PS7",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747502",
+    "affiliations": [
+      "KAIST"
+    ]
+  },
+  {
+    "id": "1732",
+    "title": "OcclusionGS: Occlusion-Guided Gaussian Splatting for Interactive Object Segmentation in Virtual Reality",
+    "authors": [
+      "Chengye Su",
+      "Dong Han",
+      "Ariel Shamir",
+      "Miao Wang"
+    ],
+    "session": "3D Asset Modeling",
+    "code": "PS7",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00051",
+    "affiliations": [
+      "Beihang University",
+      "Reichman University",
+      "Beihang University, Zhongguancun Laboratory"
+    ]
+  },
+  {
+    "id": "TVCG-3651640",
+    "title": "ESGaussianFace: Emotional and Stylized Audio-Driven Facial Animation via 3D Gaussian Splatting",
+    "authors": [
+      "Chuhang Ma",
+      "Shuai Tan",
+      "Ye Pan",
+      "Jiaolong Yang",
+      "Xin Tong"
+    ],
+    "session": "3D Asset Modeling",
+    "code": "PS7",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c1",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3651640",
+    "affiliations": [
+      "State Key Laboratory of Micro-Nano Engineering Science and John Hopcroft Center, Shanghai Jiao Tong University, Shanghai, China",
+      "Microsoft Research Asia, Beijing, China"
+    ]
+  },
+  {
+    "id": "1228",
+    "title": "Eye Contact Detectability Thresholds for Mixed Reality Telepresence",
+    "authors": [
+      "Raquel Cabrera-Araya",
+      "Siyu Huang",
+      "Walter Murphy",
+      "Anitha Chennamaneni",
+      "Voicu Popescu",
+      "Edgar Rojas-Muñoz"
+    ],
+    "session": "Remote Collaboration",
+    "code": "PS8",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747457",
+    "affiliations": [
+      "Texas A&M University",
+      "Purdue University",
+      "Texas A&M University - Central Texas"
+    ]
+  },
+  {
+    "id": "1358",
+    "title": "MURMR: A Multimodal Sensing Pipeline for Automated Group Behavior Analysis in Mixed Reality",
+    "authors": [
+      "Diana Romero",
+      "Yasra Chandio",
+      "Fatima Muhammad Anwar",
+      "Salma Elmalaki"
+    ],
+    "session": "Remote Collaboration",
+    "code": "PS8",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c2",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747536",
+    "affiliations": [
+      "University of California",
+      "University of Massachusetts Amherst"
+    ]
+  },
+  {
+    "id": "1438",
+    "title": "CrossAtlas: Evaluating Projection Techniques for Spatial Referencing in Cross-Reality Collaboration",
+    "authors": [
+      "Haoyang Yang",
+      "Chenyang Zhang",
+      "Elliott Faa",
+      "Weijian Liu",
+      "Lily Chisholm",
+      "Benjamin Lee",
+      "David Saffo",
+      "Feiyu Lu",
+      "Blair MacIntyre",
+      "Yalong Yang"
+    ],
+    "session": "Remote Collaboration",
+    "code": "PS8",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747485",
+    "affiliations": [
+      "Georgia Tech",
+      "University of Stuttgart",
+      "JPMorgan Chase",
+      "Virginia Tech",
+      "Northeastern University"
+    ]
+  },
+  {
+    "id": "1959",
+    "title": "Investigating Points of View and Their User Control in Collaborative Heterogeneous Mixed Reality",
+    "authors": [
+      "Thomaz Fèvre",
+      "Adrien Chaffangeon Caillet",
+      "Cédric Fleury",
+      "Laurence Nigay"
+    ],
+    "session": "Remote Collaboration",
+    "code": "PS8",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3748831",
+    "affiliations": [
+      "IMT Atlantique",
+      "Univ. Grenoble Alpes, CNRS, Grenoble INP, LIG"
+    ]
+  },
+  {
+    "id": "1034",
+    "title": "UniScale: Exploring Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling Interaction",
+    "authors": [
+      "Kyoungwhan Mheen",
+      "Jinwook Kim",
+      "Sang Ho Yoon"
+    ],
+    "session": "Gaze Gesture Input",
+    "code": "PS9",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747456",
+    "affiliations": [
+      "Graduate School of Culture Technology at KAIST"
+    ]
+  },
+  {
+    "id": "1265",
+    "title": "MagicPitch: 3D Object Manipulation with Gaze, Pinch, and Head Pitch",
+    "authors": [
+      "Haopeng Wang",
+      "Pavel Manakhov",
+      "Thorbjørn Mikkelsen",
+      "Florian Weidner",
+      "Ken Pfeuffer",
+      "Hans Gellersen"
+    ],
+    "session": "Gaze Gesture Input",
+    "code": "PS9",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00016",
+    "affiliations": [
+      "Lancaster University",
+      "Aarhus University",
+      "University of Glasgow"
+    ]
+  },
+  {
+    "id": "1447",
+    "title": "Point&Spawn: Mid-Air Reference-Free Object Instantiation Using Gaze and Hand Gestures in Extended Reality",
+    "authors": [
+      "Jihyeon Lee",
+      "Ken Pfeuffer",
+      "Jinwook Kim",
+      "Jeongmi Lee"
+    ],
+    "session": "Gaze Gesture Input",
+    "code": "PS9",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00060",
+    "affiliations": [
+      "Aarhus University"
+    ]
+  },
+  {
+    "id": "TVCG-3615198",
+    "title": "Manual-Free Gaze Interaction via Bayesian-Based Implicit Intention Prediction",
+    "authors": [
+      "Taewoo Jo",
+      "Ho Jung Lee",
+      "Sulim Chun",
+      "In-Kwon Lee"
+    ],
+    "session": "Gaze Gesture Input",
+    "code": "PS9",
+    "date": "2026-10-07",
+    "time": "13:45–14:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1c3",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2025.3615198",
+    "affiliations": [
+      "Department of Computer Science, Yonsei University, Seoul, Republic of Korea"
+    ]
+  },
+  {
+    "id": "1071",
+    "title": "Delegate the Details: Flexible Assembly Constraint Authoring for Collaborative XR",
+    "authors": [
+      "Benjamin Yang",
+      "Xichen He",
+      "Charlie Zou",
+      "Jen-Shuo Liu",
+      "Barbara Tversky",
+      "Steven Feiner"
+    ],
+    "session": "Assembly Workflows",
+    "code": "PS10",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00083",
+    "affiliations": [
+      "Columbia University"
+    ]
+  },
+  {
+    "id": "1449",
+    "title": "Object-Driven Event Retrieval with Assembled Object Interface for Mixed-Reality Assembly Playback",
+    "authors": [
+      "Selin Choi",
+      "Sun Ah Bae",
+      "Dooyoung Kim",
+      "Woontack Woo"
+    ],
+    "session": "Assembly Workflows",
+    "code": "PS10",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00030",
+    "affiliations": [
+      "La Trobe University"
+    ]
+  },
+  {
+    "id": "1900",
+    "title": "ZCAR: Zero-Annotation CAD-Driven Assembly Recognition for Mixed Reality Guidance",
+    "authors": [
+      "Jonghwan Bae",
+      "Haneol Kim",
+      "Sanghun Park"
+    ],
+    "session": "Assembly Workflows",
+    "code": "PS10",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00032",
+    "affiliations": [
+      "Graduate School of Virtual Convergence, Sogang University"
+    ]
+  },
+  {
+    "id": "1461",
+    "title": "Debugging Cyber-Physical Systems: The Impact of Spatial Registration and Degree of Virtuality",
+    "authors": [
+      "Nico Feld",
+      "Lucas Kreber",
+      "Jan Niclas Ruppenthal",
+      "Michael Feldmann",
+      "Stephan Diehl",
+      "Benjamin Weyers"
+    ],
+    "session": "Assembly Workflows",
+    "code": "PS10",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747542",
+    "affiliations": [
+      "Trier University"
+    ]
+  },
+  {
+    "id": "TVCG-3683951",
+    "title": "HaptiCraft: A Modular Multimodal Haptic Controller for Immersive Virtual Reality Interactions",
+    "authors": [
+      "Chaeyong Park",
+      "Jeongwoo Kim",
+      "Yuk-Gwon Song",
+      "Sang-Youn Kim",
+      "Seungmoon Choi"
+    ],
+    "session": "Vibrotactile Haptics",
+    "code": "PS11",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d2",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3683951",
+    "affiliations": [
+      "Pohang University of Science and Technology (POSTECH)",
+      "POSTECH",
+      "Korea University of Technology and Education (KOREATECH)"
+    ]
+  },
+  {
+    "id": "1068",
+    "title": "Posture-Adaptive Azimuthal Guidance via a Forearm Vibrotactile Interface for VR Navigation",
+    "authors": [
+      "Jaehyeong Hwang",
+      "Hyeseong Jin",
+      "Chaeyong Park"
+    ],
+    "session": "Vibrotactile Haptics",
+    "code": "PS11",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d2",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747524",
+    "affiliations": [
+      "Korea University"
+    ]
+  },
+  {
+    "id": "1203",
+    "title": "GroundedReach: Enabling Body-grounded Haptic Experience in Virtual Reality with an Elbow Wearable Haptic Device",
+    "authors": [
+      "Yilong Lin",
+      "Tianze Xie",
+      "Yuxin Ma",
+      "Daniele Giunchi",
+      "Mike Sinclair",
+      "Seungwoo Je",
+      "Eyal Ofek"
+    ],
+    "session": "Vibrotactile Haptics",
+    "code": "PS11",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747470",
+    "affiliations": [
+      "University of Birmingham",
+      "Southern University of Science and Technology",
+      "University of Washington"
+    ]
+  },
+  {
+    "id": "1549",
+    "title": "HaptoFlow: High-Fidelity Real-Time Vibrotactile Generation via Flow Matching for Virtual Reality",
+    "authors": [
+      "Michikuni Eguchi",
+      "Yuichi Hiroi",
+      "Takefumi Hiraki"
+    ],
+    "session": "Vibrotactile Haptics",
+    "code": "PS11",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00055",
+    "affiliations": [
+      "University of Tsukuba, Cluster, Inc.",
+      "Cluster, Inc."
+    ]
+  },
+  {
+    "id": "1124",
+    "title": "Having Dog Ears \"for Real\": Effects of Active and Passive Haptics on Embodying Non-Human Body Parts in VR",
+    "authors": [
+      "Omar Khan",
+      "Bao Han Trinh",
+      "Lee Lisle",
+      "Tiffany Do"
+    ],
+    "session": "Body Ownership",
+    "code": "PS12",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747431",
+    "affiliations": [
+      "Drexel University",
+      "Virginia Tech"
+    ]
+  },
+  {
+    "id": "1145",
+    "title": "How Avatar Appearance Reshapes Internal Representation of Hand Geometry",
+    "authors": [
+      "Maki Ogawa",
+      "Takumi Yokosaka"
+    ],
+    "session": "Body Ownership",
+    "code": "PS12",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747535",
+    "affiliations": [
+      "NTT, Inc."
+    ]
+  },
+  {
+    "id": "1779",
+    "title": "Topology-Aware Multimodal Guidance under IK-Mediated Embodiment: Heterogeneous Response Profiles in VR Motor Training",
+    "authors": [
+      "Ruochen Cao",
+      "Zequn Liang",
+      "Chenkai Zhang",
+      "Andrew Cunningham",
+      "James Walsh",
+      "Kaixing Zhao",
+      "Rui Cao"
+    ],
+    "session": "Body Ownership",
+    "code": "PS12",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00069",
+    "affiliations": [
+      "Taiyuan University of Technology",
+      "Australian Research Centre for Interactive and Virtual Environments, Adelaide University",
+      "School of Software, Northwestern Polytechnical University"
+    ]
+  },
+  {
+    "id": "1793",
+    "title": "A Hand Age-Swap Proteus Effect on Memory and Movement",
+    "authors": [
+      "Zirui Zhang",
+      "Tabitha Peck",
+      "Kathleen Degnan",
+      "Mawiignen Tony Mallen-Ntiador",
+      "Harsh Desai",
+      "Voicu Popescu"
+    ],
+    "session": "Body Ownership",
+    "code": "PS12",
+    "date": "2026-10-07",
+    "time": "14:15–15:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1d3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747506",
+    "affiliations": [
+      "Purdue University",
+      "Davidson College"
+    ]
+  },
+  {
+    "id": "1428",
+    "title": "User-Centered Evaluation of an AR Virtual Triage Tag: Responder Perceptions and Performance with Virtual and ‘Real’ Patient Actors",
+    "authors": [
+      "Cassidy Nelson",
+      "Joseph Gabbard",
+      "Jason Moats",
+      "Ranjana Mehta"
+    ],
+    "session": "Applied XR Evaluation",
+    "code": "PS13",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747522",
+    "affiliations": [
+      "University of Utah",
+      "Virginia Tech",
+      "Texas A&M",
+      "Univ. of Wisconsin-Madison"
+    ]
+  },
+  {
+    "id": "1019",
+    "title": "Effects of False Positive and False Negative Early Warnings for Hand Tracking Failures on User Trust and Confidence in Virtual Reality",
+    "authors": [
+      "Amal Hatira",
+      "Zahra Rasoulifar",
+      "Mucahit Gemici",
+      "Vrushank Phadnis",
+      "Anil Ufuk Batmaz"
+    ],
+    "session": "Applied XR Evaluation",
+    "code": "PS13",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747526",
+    "affiliations": [
+      "Concordia University",
+      "Google Inc."
+    ]
+  },
+  {
+    "id": "1957",
+    "title": "GenAI for Usability Testing AR Apps",
+    "authors": [
+      "Lina Kaschub",
+      "Rahel Schmied-Kowarzik",
+      "Rebecca Rodeck",
+      "Gerko Wende",
+      "Walid Maalej"
+    ],
+    "session": "Applied XR Evaluation",
+    "code": "PS13",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747494",
+    "affiliations": [
+      "German Aerospace Center (DLR)",
+      "Hasso Plattner Institut (HPI)"
+    ]
+  },
+  {
+    "id": "TVCG-3703957",
+    "title": "Elucidating the Effects of Augmented Reality Head-Worn Display Factors on Performance, Trust, and Behavior",
+    "authors": [
+      "Zubin Datta Choudhary",
+      "Matt Gottsacker",
+      "Hiroshi Furuya",
+      "Austin Erickson",
+      "Ryan Schubert",
+      "Gerd Bruder",
+      "Michael P Browne",
+      "Greg Welch"
+    ],
+    "session": "Applied XR Evaluation",
+    "code": "PS13",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e1",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3703957",
+    "affiliations": [
+      "University of Central Florida",
+      "KBR",
+      "Vision Products LLC"
+    ]
+  },
+  {
+    "id": "1429",
+    "title": "Drawing From Life: Interaction Techniques for 3D Drawing From Observation in Mixed Reality",
+    "authors": [
+      "Kiet Tran",
+      "Bret Jackson",
+      "Daniel Keefe"
+    ],
+    "session": "XR Authoring",
+    "code": "PS14",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00074",
+    "affiliations": [
+      "University of Minnesota - Twin Cities",
+      "Macalester College"
+    ]
+  },
+  {
+    "id": "2157",
+    "title": "Comparing Pinch and Point Poses for Single Stroke Drawing in Virtual Reality",
+    "authors": [
+      "Tushar Billakanti",
+      "Jay Henderson"
+    ],
+    "session": "XR Authoring",
+    "code": "PS14",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e2",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747460",
+    "affiliations": [
+      "Memorial University of Newfoundland"
+    ]
+  },
+  {
+    "id": "1728",
+    "title": "SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL",
+    "authors": [
+      "Lee Hyeonmin",
+      "Zheng Wei",
+      "Kyungmin Kwon",
+      "Jumin Seo",
+      "Jiwon Park",
+      "Hayoung Oh"
+    ],
+    "session": "XR Authoring",
+    "code": "PS14",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747459",
+    "affiliations": [
+      "Sungkyunkwan University",
+      "The Hong Kong University of Science and Technology"
+    ]
+  },
+  {
+    "id": "TVCG-3640423",
+    "title": "DynAvatar: Dynamic 3D Head Avatar Deformation With Expression Guided Gaussian Splatting",
+    "authors": [
+      "Wenfeng Song",
+      "Zhongyong Ye",
+      "Zhenyu Wu",
+      "Shuai Li",
+      "Xia Hou",
+      "Aimin Hao"
+    ],
+    "session": "XR Authoring",
+    "code": "PS14",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e2",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2025.3640423",
+    "affiliations": [
+      "Computer School, Beijing Information Science and Technology University, Beijing, China",
+      "School of Computing and Artificial Intelligence, Southwest Jiaotong University, Chengdu, China",
+      "State Key Laboratory of Virtual Reality Technology and Systems, Beihang University, Beijing, China"
+    ]
+  },
+  {
+    "id": "1126",
+    "title": "Gaze-Contingent Facial Windows to Support Task-based VR Interaction",
+    "authors": [
+      "Theophilus Teo",
+      "Chenkai Zhang",
+      "Allison Jing",
+      "Heesook Shin",
+      "Yongho Lee",
+      "Youn-Hee Gil",
+      "Mark Billinghurst",
+      "Gun Lee"
+    ],
+    "session": "Shared Spatial Cues",
+    "code": "PS15",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00033",
+    "affiliations": [
+      "Adelaide University",
+      "RMIT University",
+      "ETRI"
+    ]
+  },
+  {
+    "id": "1450",
+    "title": "Sharing Roughness with Hand-Outline Visualization to Reduce Sensory Asymmetry in VR Collaboration",
+    "authors": [
+      "Minju Baeck",
+      "Yoonseok Shin",
+      "Hyunjin Lee",
+      "Boram Yoon",
+      "Sang Ho Yoon",
+      "Woontack Woo"
+    ],
+    "session": "Shared Spatial Cues",
+    "code": "PS15",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e3",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747495",
+    "affiliations": [
+      "KAIST KI-ITC ARRC"
+    ]
+  },
+  {
+    "id": "1472",
+    "title": "From Asymmetric Guidance to Shared Evidence: Governing the Visibility of Spatial Cues in Multi-User Virtual Reality",
+    "authors": [
+      "Hayeon Kim",
+      "In-Kwon Lee"
+    ],
+    "session": "Shared Spatial Cues",
+    "code": "PS15",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e3",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747513",
+    "affiliations": [
+      "Sogang University",
+      "Yonsei University"
+    ]
+  },
+  {
+    "id": "1524",
+    "title": "The Three-Body Problem of Collaboration: Effects of Asymmetric Physical Co-Presence in Augmented Reality",
+    "authors": [
+      "Francesco Vona",
+      "Michael Stern",
+      "Catarina Moreira",
+      "Maurizio Vergari",
+      "Joaquim Jorge",
+      "Jan-Niklas Voigt-Antons"
+    ],
+    "session": "Shared Spatial Cues",
+    "code": "PS15",
+    "date": "2026-10-07",
+    "time": "17:15–18:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1e3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747504",
+    "affiliations": [
+      "Hamm-Lippstadt University of Applied Sciences",
+      "University of Technology Sydney",
+      "Technical University of Berlin",
+      "INESC-ID/Instituto Superior Técnico da Universidade de Lisboa"
+    ]
+  },
+  {
+    "id": "1150",
+    "title": "DynFOA: Generating First-Order Ambisonics with Conditional Diffusion for Dynamic and Acoustically Complex 360-Degree Videos",
+    "authors": [
+      "Ziyu Luo",
+      "Lin Chen",
+      "Qiang Qu",
+      "Xiaoming Chen",
+      "Yiran Shen"
+    ],
+    "session": "Spatial Audio",
+    "code": "PS16",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747482",
+    "affiliations": [
+      "School of Computer and Artificial Intelligence, Beijing Technology and Business University",
+      "School of Computer Science, The University of Sydney",
+      "School of Software, Shandong University"
+    ]
+  },
+  {
+    "id": "1355",
+    "title": "The influence of room-adapted spatial audio rendering on a holographic calling experience",
+    "authors": [
+      "Jaakko Heikkinen",
+      "Johannes M. Arend",
+      "Agnes Kloft",
+      "Tapio Lokki",
+      "Nils Meyer-Kahlen"
+    ],
+    "session": "Spatial Audio",
+    "code": "PS16",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747441",
+    "affiliations": [
+      "Aalto University"
+    ]
+  },
+  {
+    "id": "1547",
+    "title": "Switched Reading: Toward Seamless Visual-Auditory Switching When Reading Text in Augmented/Mixed Reality",
+    "authors": [
+      "Kazuyuki Fujita",
+      "Yuto Matsui",
+      "Ikuru Sato",
+      "Guanghan Zhao",
+      "Yoshifumi Kitamura"
+    ],
+    "session": "Spatial Audio",
+    "code": "PS16",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00089",
+    "affiliations": [
+      "Research Institute of Electrical Communication, Tohoku University"
+    ]
+  },
+  {
+    "id": "1743",
+    "title": "Audiovisual Discrepancies in Large-Scale VR: Impact of Physical Sound Source Distance",
+    "authors": [
+      "Wen-Yu Guo",
+      "Sen-Zhe Xu",
+      "Qiang Tong",
+      "JinFeng Li",
+      "penghui yuan",
+      "ShangMing Zhu",
+      "Ling-Long Zou",
+      "Song-Hai Zhang"
+    ],
+    "session": "Spatial Audio",
+    "code": "PS16",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747418",
+    "affiliations": [
+      "Beijing Information Science and Technology University",
+      "University of Science and Technology",
+      "Tsinghua University, BNRist"
+    ]
+  },
+  {
+    "id": "1321",
+    "title": "Beyond Single-Perspective Ground Truth: Systematic Biases and Inter-Perspective Misalignment in Avatar-Mediated Emotion Perception",
+    "authors": [
+      "Bowon Kim",
+      "Hyunchul Kim",
+      "Yongho Lee",
+      "Heesook Shin",
+      "Youn-Hee Gil",
+      "Jeongmi Lee"
+    ],
+    "session": "Social Avatars",
+    "code": "PS17",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00048",
+    "affiliations": [
+      "KAIST",
+      "ETRI"
+    ]
+  },
+  {
+    "id": "1958",
+    "title": "When the Group Plays Along: How Avatar Appearance Commonality and Group Size Influence Drumming Behavior and Group Perception in VR",
+    "authors": [
+      "Yong-Hao Hu",
+      "Takato Mizuho",
+      "Yuji Hatada",
+      "Takefumi Hiraki",
+      "Takuji Narumi"
+    ],
+    "session": "Social Avatars",
+    "code": "PS17",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00092",
+    "affiliations": [
+      "The University of Tokyo",
+      "University of Tsukuba, Cluster Metaverse Lab"
+    ]
+  },
+  {
+    "id": "TVCG-3668294",
+    "title": "Effects of Social Contextual Variation Using Partner Avatars on Memory Acquisition and Retention",
+    "authors": [
+      "Takato Mizuho",
+      "Takuji Narumi",
+      "Hideaki Kuzuoka"
+    ],
+    "session": "Social Avatars",
+    "code": "PS17",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f2",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3668294",
+    "affiliations": [
+      "Graduate School of Information Science and Technology, The University of Tokyo, Tokyo, Japan"
+    ]
+  },
+  {
+    "id": "1459",
+    "title": "Too Close for Comfort: Continuous Anxiety Decoding from Physiology and Embodied Signals in Social VR",
+    "authors": [
+      "Jiyoon Park",
+      "June Kang",
+      "Christian Wallraven"
+    ],
+    "session": "Social Avatars",
+    "code": "PS17",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747427",
+    "affiliations": [
+      "Korea University"
+    ]
+  },
+  {
+    "id": "1017",
+    "title": "Evaluating Vergence–Accommodation Conflict in Gaze-Based 3D Target Selection",
+    "authors": [
+      "Mohammad Raihanul Bashar",
+      "Mohammadreza Amini",
+      "Aunnoy K Mutasim",
+      "Mayra Barrera Machuca",
+      "Wolfgang Stuerzlinger",
+      "Anil Ufuk Batmaz"
+    ],
+    "session": "Gaze Selection",
+    "code": "PS18",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f3",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747445",
+    "affiliations": [
+      "Concordia University",
+      "University of Calgary",
+      "Simon Fraser University"
+    ]
+  },
+  {
+    "id": "1032",
+    "title": "Investigating Depth-Based Target Expansion for Gaze Selection with Dwell Activation in Virtual Environments",
+    "authors": [
+      "Rumeysa Turkmen",
+      "Zahra Rasoulifar",
+      "Aunnoy K Mutasim",
+      "Anil Ufuk Batmaz"
+    ],
+    "session": "Gaze Selection",
+    "code": "PS18",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747517",
+    "affiliations": [
+      "Concordia University",
+      "University of Calgary"
+    ]
+  },
+  {
+    "id": "1111",
+    "title": "Dynamic Vergence–Accommodation Conflict: Effects on 3D Selection Performance When Target Depth Changes",
+    "authors": [
+      "Zahra Rasoulifar",
+      "Rumeysa Turkmen",
+      "Mayra Barrera Machuca",
+      "Wolfgang Stuerzlinger",
+      "Anil Ufuk Batmaz"
+    ],
+    "session": "Gaze Selection",
+    "code": "PS18",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747498",
+    "affiliations": [
+      "Concordia University",
+      "University of Calgary",
+      "Simon Fraser University"
+    ]
+  },
+  {
+    "id": "2059",
+    "title": "Eye-vergence Depth Estimation for Hands-free 3D Selection in VR",
+    "authors": [
+      "David Correia",
+      "Andrew Duchowski",
+      "Joaquim Jorge",
+      "Anderson Maciel"
+    ],
+    "session": "Gaze Selection",
+    "code": "PS18",
+    "date": "2026-10-07",
+    "time": "17:45–18:45",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-1f3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00079",
+    "affiliations": [
+      "Instituto Superior Técnico, University of Lisbon",
+      "Clemson University",
+      "INESC-ID, Instituto Superior, Técnico, Univ. of Lisbon"
+    ]
+  },
+  {
+    "id": "1035",
+    "title": "Signals of AI Hallucination: Designing Hallucination-Aware Cues for Embodied Conversational Agents in VR",
+    "authors": [
+      "Xiaoran Yang",
+      "Yang Zhan",
+      "Xie He",
+      "Yuxuan Huang",
+      "Yichen Yu",
+      "Zhuo Wang",
+      "Noboru Matsuda",
+      "Qiao Jin"
+    ],
+    "session": "Embodied Agents",
+    "code": "PS19",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747489",
+    "affiliations": [
+      "North Carolina State University",
+      "Carnegie Mellon University",
+      "Xi'an Jiaotong-Liverpool University"
+    ]
+  },
+  {
+    "id": "1663",
+    "title": "The Effects of an Agent's Clarifying Questioning Behavior During Task-guidance in Virtual Reality",
+    "authors": [
+      "Rohith Venkatakrishnan",
+      "Roshan Venkatakrishnan",
+      "Ahmed Rageeb Ahsan",
+      "Andrew W. Tompkins",
+      "Eric Ragan",
+      "Jaime Ruiz"
+    ],
+    "session": "Embodied Agents",
+    "code": "PS19",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00056",
+    "affiliations": [
+      "University of Central Florida",
+      "University of Florida"
+    ]
+  },
+  {
+    "id": "2201",
+    "title": "Self-Resemblance and Activity-Aware Responses Shape Relational Openness and Reflection in XR Companion Interaction",
+    "authors": [
+      "Hyeongil Nam",
+      "Jeewoo Kim",
+      "Kangsoo Kim"
+    ],
+    "session": "Embodied Agents",
+    "code": "PS19",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747480",
+    "affiliations": [
+      "Hanyang University ERICA",
+      "University of Calgary"
+    ]
+  },
+  {
+    "id": "2222",
+    "title": "VAGENT: A Vision-Language Embodied Agent for Attention Awareness and Guidance in Virtual Reality",
+    "authors": [
+      "Yi Li",
+      "Yixin Dai",
+      "Chen Li",
+      "Peter H. F. Ng",
+      "Qing Li"
+    ],
+    "session": "Embodied Agents",
+    "code": "PS19",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00059",
+    "affiliations": [
+      "The Hong Kong Polytechnic University"
+    ]
+  },
+  {
+    "id": "1221",
+    "title": "On-Demand Gaze-Triggered SSVEP: Toward Comfortable Brain–Computer Interaction in AR/MR Environments",
+    "authors": [
+      "Chih Hao Hsu",
+      "Chi-Ming Chung",
+      "Yu-Lin Chu",
+      "Yun-Chieh Hsu",
+      "Ching-Hung Tsai",
+      "Yu-Te Wang"
+    ],
+    "session": "Teleoperation",
+    "code": "PS20",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00058",
+    "affiliations": [
+      "National Taiwan University",
+      "CITI, Academia Sinica"
+    ]
+  },
+  {
+    "id": "1369",
+    "title": "Understanding User Adaptation to Network Impairments and Training in Immersive VR Teleoperation",
+    "authors": [
+      "Yu Gong",
+      "Yawen Zhang",
+      "Yanyan Liu",
+      "Yutong Wu",
+      "Haofei Wang"
+    ],
+    "session": "Teleoperation",
+    "code": "PS20",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747539",
+    "affiliations": [
+      "South China University of Technology"
+    ]
+  },
+  {
+    "id": "1385",
+    "title": "Look to Move and Grasp: A Gaze-Only VR Framework for Robot Teleoperation",
+    "authors": [
+      "Xinhai Wu",
+      "Tiantian Wang",
+      "Xinyu Zhang"
+    ],
+    "session": "Teleoperation",
+    "code": "PS20",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747442",
+    "affiliations": [
+      "East China Normal University"
+    ]
+  },
+  {
+    "id": "1781",
+    "title": "Exploring Cross-Reality Transitions between Projections and Head-Mounted Displays for Immersive Digital Art",
+    "authors": [
+      "Xiangpeng Fu",
+      "Mads Haahr"
+    ],
+    "session": "Teleoperation",
+    "code": "PS20",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747530",
+    "affiliations": [
+      "Trinity College Dublin"
+    ]
+  },
+  {
+    "id": "1100",
+    "title": "Switching Between Worlds: A Comparative Study of Hand-Tracking Gestures and System UIs for XR Application Transition",
+    "authors": [
+      "Fengze Zhang",
+      "Xinmeng Ren",
+      "Shengyang Luo",
+      "Yingjie Chen",
+      "Christos Mousas"
+    ],
+    "session": "Hand Gestures",
+    "code": "PS21",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00027",
+    "affiliations": [
+      "Purdue University"
+    ]
+  },
+  {
+    "id": "1521",
+    "title": "Did I Do It Differently? Comparing Gesture Elicitation in Virtual and Augmented Reality",
+    "authors": [
+      "Jieqiong Li",
+      "Zahra Borhani",
+      "Matthew Buckman",
+      "Adam Williams",
+      "Yanlin Guo",
+      "Mayra Barrera Machuca",
+      "Andreea Danielescu",
+      "Francisco Ortega"
+    ],
+    "session": "Hand Gestures",
+    "code": "PS21",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00026",
+    "affiliations": [
+      "Colorado State University",
+      "University of Calgary",
+      "Wordly, Inc"
+    ]
+  },
+  {
+    "id": "1223",
+    "title": "Tackling Open Set Gesture and Voice Interaction in 3D with Runtime Code Generation",
+    "authors": [
+      "Clare Heinbaugh",
+      "Zhaomou Song",
+      "John Dudley",
+      "Per Ola Kristensson"
+    ],
+    "session": "Hand Gestures",
+    "code": "PS21",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00075",
+    "affiliations": [
+      "University of Cambridge"
+    ]
+  },
+  {
+    "id": "TVCG-3690947",
+    "title": "SelfBlending: Artificial Intelligence-driven Augmentation with Hand Interactions for Seamless Reality Blending in Virtual Environments",
+    "authors": [
+      "Ahmed Elsharkawy",
+      "Bocheon Gim",
+      "Aya Ataya",
+      "SeungJun Kim"
+    ],
+    "session": "Hand Gestures",
+    "code": "PS21",
+    "date": "2026-10-08",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2a3",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3690947",
+    "affiliations": [
+      "Department of AI Convergence, Gwangju Institute of Science and Technology (GIST), Gwangju, South Korea"
+    ]
+  },
+  {
+    "id": "1307",
+    "title": "SemanticXR: Low Power and Real-time Queryable Semantic Mapping with an Object-Level Distributed Architecture",
+    "authors": [
+      "Rahul Singh",
+      "Devdeep Ray",
+      "Connor Smith",
+      "Sarita Adve"
+    ],
+    "session": "XR Infrastructure",
+    "code": "PS22",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747455",
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "NVIDIA"
+    ]
+  },
+  {
+    "id": "1960",
+    "title": "DELUGE: Decomposed Entropy-coded Live Unstructured Geometry Exchange for Real-time Particle Streaming",
+    "authors": [
+      "Hikari Yanagawa",
+      "Yuichi Hiroi",
+      "Takefumi Hiraki"
+    ],
+    "session": "XR Infrastructure",
+    "code": "PS22",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747487",
+    "affiliations": [
+      "Cluster Metaverse Lab"
+    ]
+  },
+  {
+    "id": "2130",
+    "title": "IMRSIVE: Inverse Mixed Reality for Autonomous Systems Interacting in Virtual Environments",
+    "authors": [
+      "Ayan Joshi",
+      "Liam Seymour",
+      "Sabur Baidya"
+    ],
+    "session": "XR Infrastructure",
+    "code": "PS22",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00073",
+    "affiliations": [
+      "University of Louisville"
+    ]
+  },
+  {
+    "id": "TVCG-3695303",
+    "title": "Grand Challenges in Cross Reality",
+    "authors": [
+      "Christoph Anthes",
+      "Mark Billinghurst",
+      "Uwe Grünefeld",
+      "Hans-Christian Jetter",
+      "Hai-Ning Liang",
+      "Frank Maurer",
+      "David Aigner",
+      "Craig Anslow",
+      "Guillaume Bataille",
+      "Abraham G. Campbell",
+      "Judith Friedl-Knirsch",
+      "Alexander Gall",
+      "Renan Guarese",
+      "Sebastian Hubenschmid",
+      "Yue Li",
+      "Fabian Pointecker",
+      "Andreas Riegler",
+      "Daniel Roth",
+      "Rishi Vanukuru",
+      "Nanjia Wang",
+      "Lingyun Yu",
+      "Johannes Zagermann",
+      "Daniel Zielasko"
+    ],
+    "session": "XR Infrastructure",
+    "code": "PS22",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b1",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3695303",
+    "affiliations": [
+      "Communications and Media, FH Upper Austria",
+      "Adelaide University",
+      "Universität Duisburg-Essen",
+      "University of Lübeck",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "University of Calgary",
+      "Victoria University of Wellington",
+      "Orange Research",
+      "University College Dublin",
+      "Universität Passau",
+      "KTH Royal Institute of Technology",
+      "Aarhus University",
+      "Xi'an Jiaotong-Liverpool University",
+      "Technical University of Munich",
+      "University of Colorado Boulder",
+      "University of Konstanz",
+      "Technical University of Denmark"
+    ]
+  },
+  {
+    "id": "TVCG-3617940",
+    "title": "Comparison of User Performance and Experience between Light Field and Conventional AR Glasses",
+    "authors": [
+      "Wei-An Teng",
+      "Su-Ling Yeh",
+      "Homer H Chen"
+    ],
+    "session": "Near-Eye Optics",
+    "code": "PS23",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b2",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2025.3617940",
+    "affiliations": [
+      "Department of Electrical Engineering, Graduate Institute of Communication Engineering, National Taiwan University, Taipei, Taiwan",
+      "Department of Psychology, Graduate Institute of Brain and Mind Sciences, Neurobiology and Cognitive Science Center, Center for Artificial Intelligence and Advanced Robotics, National Taiwan University, Taipei, Taiwan",
+      "Department of Electrical Engineering, Graduate Institute of Communication Engineering, and Graduate Institute of Networking and Multimedia, National Taiwan University, Taipei, Taiwan"
+    ]
+  },
+  {
+    "id": "1140",
+    "title": "Effects of Vergence–Accommodation Conflict Magnitude and Direction on Near-field Augmented Reality Depth Perception",
+    "authors": [
+      "Dakota Kenoyer-Healy",
+      "Md. Moinul Islam",
+      "Mohammed Safayet Arefin"
+    ],
+    "session": "Near-Eye Optics",
+    "code": "PS23",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00052",
+    "affiliations": [
+      "Colorado State University"
+    ]
+  },
+  {
+    "id": "1798",
+    "title": "Impact of Inter-Pupillary Distance, its Discrepancy with Inter-Camera Distance, and Viewing Methods on Near-Field Size Perception in eXtended Reality",
+    "authors": [
+      "Chandni Murmu",
+      "Rohith Venkatakrishnan",
+      "Roshan Venkatakrishnan",
+      "Wen-Chieh Lin",
+      "Andrew Robb",
+      "Christopher Pagano",
+      "Sabarish V. Babu"
+    ],
+    "session": "Near-Eye Optics",
+    "code": "PS23",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00057",
+    "affiliations": [
+      "Texas A&M University",
+      "University of Central Florida",
+      "National Yang Ming Chiao Tung University",
+      "Clemson University"
+    ]
+  },
+  {
+    "id": "1482",
+    "title": "Egomotion Amplifies Vertical Disparity Discomfort in See-Through Augmented Reality",
+    "authors": [
+      "Alice Sansalone",
+      "Andrea Canessa",
+      "Silvio Sabatini",
+      "Gerrit Maus",
+      "Agostino Gibaldi"
+    ],
+    "session": "Near-Eye Optics",
+    "code": "PS23",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747478",
+    "affiliations": [
+      "University of Genoa",
+      "Magic Leap"
+    ]
+  },
+  {
+    "id": "1122",
+    "title": "Poros: Perception-Enabled Interactive Assistance for Appliance Use by Blind and Low Vision Users",
+    "authors": [
+      "Yuxin Shen",
+      "Anqi Li",
+      "Wenxuan Zhao",
+      "Wei Liang"
+    ],
+    "session": "Accessible Navigation",
+    "code": "PS24",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747537",
+    "affiliations": [
+      "School of Computer Science & Technology",
+      "Beijing Institute of Technology"
+    ]
+  },
+  {
+    "id": "2110",
+    "title": "How VR Systems Impact Virtual Navigation for Blind People",
+    "authors": [
+      "Manuel Piçarra",
+      "João Guerreiro"
+    ],
+    "session": "Accessible Navigation",
+    "code": "PS24",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b3",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747475",
+    "affiliations": [
+      "Universidade de Lisboa"
+    ]
+  },
+  {
+    "id": "2177",
+    "title": "Navigating the Last Mile: Evaluating Head- and Cane-Mounted Cameras for Egocentric Spatial Awareness",
+    "authors": [
+      "Apurv Varshney",
+      "Lucas Nadolskis",
+      "Tobias Höllerer",
+      "Michael Beyeler"
+    ],
+    "session": "Accessible Navigation",
+    "code": "PS24",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00029",
+    "affiliations": [
+      "University of California"
+    ]
+  },
+  {
+    "id": "2190",
+    "title": "Identifying VR Accessibility Barriers: A Mixed-Methods Study of Controllers, Hand Tracking, and 360-Video",
+    "authors": [
+      "Marta Kuźmicz",
+      "Dorota Kamińska"
+    ],
+    "session": "Accessible Navigation",
+    "code": "PS24",
+    "date": "2026-10-08",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2b3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00082",
+    "affiliations": [
+      "Lodz University of Technology"
+    ]
+  },
+  {
+    "id": "TVCG-3704898",
+    "title": "Revenge of the Sick: A Meta-Analysis of Washout Periods in Cybersickness Research",
+    "authors": [
+      "Tongyu Nie",
+      "Ville Cantory",
+      "Courtney Hutton Pospick",
+      "Danhua Zhang",
+      "Haoyu Tan",
+      "Sam Adeniyi",
+      "Fei Wu",
+      "Daniel Zielasko",
+      "Isayas Berhe Adhanom",
+      "Evan Suma Rosenberg"
+    ],
+    "session": "Task Reliability",
+    "code": "PS25",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c1",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3704898",
+    "affiliations": [
+      "University of Minnesota",
+      "Technical University of Denmark",
+      "Texas State University"
+    ]
+  },
+  {
+    "id": "1523",
+    "title": "AR on Ladders: Augmented Reality Tasks on Instability While Working on a Ladder",
+    "authors": [
+      "Andrew Stewart",
+      "Wei-An Teng",
+      "Joseph Gabbard",
+      "Michael L. Madigan"
+    ],
+    "session": "Task Reliability",
+    "code": "PS25",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747528",
+    "affiliations": [
+      "Virginia Tech"
+    ]
+  },
+  {
+    "id": "1594",
+    "title": "ReAlign: Closed-Loop Support for Continuous Virtual Reality Tasks",
+    "authors": [
+      "Hayeon Kim",
+      "In-Kwon Lee"
+    ],
+    "session": "Task Reliability",
+    "code": "PS25",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c1",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747479",
+    "affiliations": [
+      "Sogang University",
+      "Yonsei University"
+    ]
+  },
+  {
+    "id": "TVCG-3715380",
+    "title": "Signal or Noise? How User Movement and Sensor Placement Impact Physiological Data Collection in 6DoF Virtual Reality",
+    "authors": [
+      "Matthieu Blanchard",
+      "Bertrand Massot",
+      "Pierre Raimbaud",
+      "Guillaume Lavoue"
+    ],
+    "session": "Task Reliability",
+    "code": "PS25",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c1",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3715380",
+    "affiliations": [
+      "Université Claude Bernard Lyon 1, LIRIS",
+      "Université Claude Bernard Lyon 1, CPE Lyon, INL"
+    ]
+  },
+  {
+    "id": "1246",
+    "title": "Gaze-Contingent Counter-Vection Noise for Cybersickness Reduction",
+    "authors": [
+      "Colin Groth",
+      "Henry Kam",
+      "Piotr Didyk",
+      "Qi Sun"
+    ],
+    "session": "Cybersickness Mitigation",
+    "code": "PS26",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00045",
+    "affiliations": [
+      "New York University",
+      "Università della Svizzera italiana"
+    ]
+  },
+  {
+    "id": "1700",
+    "title": "Towards General Motion Sickness Reduction via Semi-random Galvanic Vestibular Stimulation",
+    "authors": [
+      "Ricardo Hendrichs",
+      "Johann Habakuk Israel",
+      "Marcus Magnor",
+      "Colin Groth"
+    ],
+    "session": "Cybersickness Mitigation",
+    "code": "PS26",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c2",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747448",
+    "affiliations": [
+      "HTW",
+      "TU",
+      "New York University"
+    ]
+  },
+  {
+    "id": "1961",
+    "title": "Feeling Visual Motion: Mitigating Cybersickness in VR Using Tactile Motion Cues",
+    "authors": [
+      "Hyeseong Jin",
+      "Jaehyeong Hwang",
+      "Chaeyong Park"
+    ],
+    "session": "Cybersickness Mitigation",
+    "code": "PS26",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00066",
+    "affiliations": [
+      "Korea University"
+    ]
+  },
+  {
+    "id": "2252",
+    "title": "Cybersickness Reduction Effects of Visual and Vestibular Player-Fixed Rest Frames",
+    "authors": [
+      "Jungha Kim",
+      "Seunghoon Park",
+      "Chaeyong Park",
+      "Sun-Uk Lee",
+      "Gerard Kim"
+    ],
+    "session": "Cybersickness Mitigation",
+    "code": "PS26",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747491",
+    "affiliations": [
+      "Korea University",
+      "PUBG Research Center, KRAFTON Inc.",
+      "Korea University Medical Center"
+    ]
+  },
+  {
+    "id": "1240",
+    "title": "ImmPres: Exploring the Potential of Mixed Reality Presentations in Real-world Office Settings",
+    "authors": [
+      "Mats Ellenberg",
+      "Weizhou Luo",
+      "Marc Satkowski",
+      "Raimund Dachselt"
+    ],
+    "session": "Immersive Experiences and Culture",
+    "code": "PS27",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747423",
+    "affiliations": [
+      "University of Technology",
+      "Fraunhofer Institute for Process Engineering and Packaging IVV"
+    ]
+  },
+  {
+    "id": "1533",
+    "title": "LLM-Think-Alouds: Multimodal Player Experience Analysis for VR Playtesting",
+    "authors": [
+      "Erdem Murat",
+      "Yongqi Zhang",
+      "Liuchuan Yu",
+      "Siraj Sabah",
+      "Lap-Fai Yu"
+    ],
+    "session": "Immersive Experiences and Culture",
+    "code": "PS27",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747474",
+    "affiliations": [
+      "George Mason University"
+    ]
+  },
+  {
+    "id": "1534",
+    "title": "More Than Immersion: How Virtual Cultural Experiences Influence Identity, Reflection and Presence Among Migrants",
+    "authors": [
+      "Nishadi Ariyasinghe",
+      "Simon McCallum",
+      "Craig Anslow"
+    ],
+    "session": "Immersive Experiences and Culture",
+    "code": "PS27",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00019",
+    "affiliations": [
+      "Victoria University of Wellington"
+    ]
+  },
+  {
+    "id": "1641",
+    "title": "A Decade of Extended Reality in Cultural Heritage (2015-2025): A Systematic Literature Review",
+    "authors": [
+      "Desirè Laviola",
+      "Alessandro Evangelista",
+      "Michele Gattullo",
+      "Vito Manghisi",
+      "Antonio Uva"
+    ],
+    "session": "Immersive Experiences and Culture",
+    "code": "PS27",
+    "date": "2026-10-08",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2c3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747515",
+    "affiliations": [
+      "Polytechnic University of Bari"
+    ]
+  },
+  {
+    "id": "1108",
+    "title": "VIPA: View-Invariant Projector-Based Adversarial Attack",
+    "authors": [
+      "Jiyu Han",
+      "Qingyue Deng",
+      "Bingyao Huang"
+    ],
+    "session": "Projection and Display Techniques",
+    "code": "PS28",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747430",
+    "affiliations": [
+      "Southwest University"
+    ]
+  },
+  {
+    "id": "1176",
+    "title": "Text2Makeup-DPM: A Text-Driven Dynamic Projection Mapping Makeup System for Interactive Facial Augmentation",
+    "authors": [
+      "Kemeng Zhang",
+      "Yoshihiro Watanabe"
+    ],
+    "session": "Projection and Display Techniques",
+    "code": "PS28",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747510",
+    "affiliations": [
+      "Institute of Science Tokyo"
+    ]
+  },
+  {
+    "id": "1079",
+    "title": "Fast 3D Gaussian Splatting with Blue-Noise Stochastic Sampling for Dynamic Projection Mapping",
+    "authors": [
+      "Hayato Koriyama",
+      "Yoshihiro Watanabe"
+    ],
+    "session": "Projection and Display Techniques",
+    "code": "PS28",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747507",
+    "affiliations": [
+      "Institute of Science Tokyo"
+    ]
+  },
+  {
+    "id": "1088",
+    "title": "[EXTENDED] LowPowAR: Power-Constrained Tone Mapping for Augmented Reality",
+    "authors": [
+      "Weikai Lin",
+      "Sheng Zhao",
+      "Ian Ross",
+      "Carl Marshall",
+      "Sushant Kondguli",
+      "Yuhao Zhu"
+    ],
+    "session": "Projection and Display Techniques",
+    "code": "PS28",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3748828",
+    "affiliations": [
+      "University of Rochester",
+      "Meta"
+    ]
+  },
+  {
+    "id": "1546",
+    "title": "Effects of Spatial Perspective and Frame of Reference Integration on Gaze Behavior and Spatial Learning",
+    "authors": [
+      "Yu Zhao",
+      "Jeanine Stefanucci",
+      "Sarah Creem-Regehr",
+      "Bobby Bodenheimer"
+    ],
+    "session": "Navigation Cues",
+    "code": "PS29",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d2",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747490",
+    "affiliations": [
+      "Kennesaw State University",
+      "The University of Utah",
+      "Vanderbilt University"
+    ]
+  },
+  {
+    "id": "2046",
+    "title": "Central or Peripheral? Investigating AR Navigation Cue Placement in Multitasking Environments",
+    "authors": [
+      "Nauvyashree Anbarasan",
+      "Xiaoyan Zhou",
+      "Pooria Ghavamian",
+      "Renan Guarese",
+      "Andrii Matviienko"
+    ],
+    "session": "Navigation Cues",
+    "code": "PS29",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00022",
+    "affiliations": [
+      "KTH Royal Institute of Technology",
+      "Maynooth International Engineering College, Maynooth University"
+    ]
+  },
+  {
+    "id": "2264",
+    "title": "Actionable Guidance Outperforms Map and Compass Cues in Demanding Immersive VR Wayfinding",
+    "authors": [
+      "Apurv Varshney",
+      "Lily Turkstra",
+      "Jiaxin Su",
+      "Mable zhou",
+      "Scott Grafton",
+      "Barry Giesbrecht",
+      "Mary Hegarty",
+      "Michael Beyeler"
+    ],
+    "session": "Navigation Cues",
+    "code": "PS29",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d2",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747426",
+    "affiliations": [
+      "University of California"
+    ]
+  },
+  {
+    "id": "1248",
+    "title": "Effects of Field-of-View Restriction and Peripheral Teleportation on Path Integration during Virtual Locomotion",
+    "authors": [
+      "Tongyu Nie",
+      "Yuxuan Huang",
+      "Ville Cantory",
+      "Danhua Zhang",
+      "Evan Suma Rosenberg"
+    ],
+    "session": "Navigation Cues",
+    "code": "PS29",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747523",
+    "affiliations": [
+      "Engineering at University of Minnesota",
+      "North Carolina State University"
+    ]
+  },
+  {
+    "id": "1049",
+    "title": "Modeling Throwing Selection in Virtural Reality",
+    "authors": [
+      "Jae-Yeop Jeong",
+      "Wolfgang Stuerzlinger",
+      "Jin-Woo Jeong"
+    ],
+    "session": "3D Manipulation",
+    "code": "PS30",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747344",
+    "affiliations": [
+      "Seoul National University of Science and Technology",
+      "Simon Fraser University"
+    ]
+  },
+  {
+    "id": "1677",
+    "title": "Investigating Scale-Control Strategies for Portal-Based Remote Object Manipulation in Virtual Reality",
+    "authors": [
+      "Seungwoo Eun",
+      "Isaac Cho",
+      "Myungho Lee"
+    ],
+    "session": "3D Manipulation",
+    "code": "PS30",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00031",
+    "affiliations": [
+      "Pusan National University",
+      "Hallym University"
+    ]
+  },
+  {
+    "id": "TVCG-3703476",
+    "title": "Rubbing Interaction with Two-Handed Virtual Reality Controllers",
+    "authors": [
+      "Huawei Tu",
+      "BoYu Gao",
+      "Weiqiang Xin",
+      "Guanyu Ye",
+      "Hai-Ning Liang"
+    ],
+    "session": "3D Manipulation",
+    "code": "PS30",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d3",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3703476",
+    "affiliations": [
+      "La Trobe University",
+      "Jinan University",
+      "Guangdong University of Education",
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ]
+  },
+  {
+    "id": "1237",
+    "title": "RadBoxing: A Virtual Reality Environment for Detecting and Annotating Abnormalities in Volumetric Medical Imaging",
+    "authors": [
+      "Katrina Visintainer",
+      "Alex Detrich",
+      "Kyle Guttman",
+      "Dongyu Zhang",
+      "Jeanine Stefanucci",
+      "Megan Mills",
+      "Jason Orlosky"
+    ],
+    "session": "3D Manipulation",
+    "code": "PS30",
+    "date": "2026-10-08",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2d3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00061",
+    "affiliations": [
+      "Augusta University",
+      "University of Utah"
+    ]
+  },
+  {
+    "id": "1141",
+    "title": "CyberSelf: Embodied Self-Distancing for Emotional Support in Virtual Reality",
+    "authors": [
+      "Bing Li",
+      "Yan Hu",
+      "Tinghui Li",
+      "Yinuo Zhang",
+      "Wen Ma",
+      "Yuanfeng Zhou",
+      "Yiran Shen"
+    ],
+    "session": "Affective XR",
+    "code": "PS31",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e1",
+    "award": "Best Paper Award",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747451",
+    "affiliations": [
+      "School of Software, Shandong University",
+      "Blekinge Institute of Technology",
+      "School of Computer Science, The University of Sydney",
+      "School of Foreign Language and Literature, Shandong University"
+    ]
+  },
+  {
+    "id": "1660",
+    "title": "To Understand Changes of Emotion and Cognitive Efforts in VR",
+    "authors": [
+      "Riku Otono",
+      "John Moore",
+      "Jingruo Chen",
+      "Zane Karai",
+      "Kunal Gupta",
+      "Peta Murphy",
+      "Jo Nunnerley",
+      "Mark Billinghurst"
+    ],
+    "session": "Affective XR",
+    "code": "PS31",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747477",
+    "affiliations": [
+      "University of Auckland",
+      "Cornell University",
+      "Laura Fergusson Brain Injury Trust",
+      "University of Otago"
+    ]
+  },
+  {
+    "id": "2064",
+    "title": "Towards Calibration-Free Affective Modeling from Physiological and Behavioral Signals in Immersive VR Interaction",
+    "authors": [
+      "Yutong Wu",
+      "Yawen Zhang",
+      "Yanyan Liu",
+      "Yu Gong",
+      "Haofei Wang"
+    ],
+    "session": "Affective XR",
+    "code": "PS31",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747534",
+    "affiliations": [
+      "South China University of Technology",
+      "Pengcheng Laboratory"
+    ]
+  },
+  {
+    "id": "2320",
+    "title": "Asymmetric Threat Manipulation and Counterbalanced Leadership Cues: Effects on Decision Making, Evacuation, and Visual Attention in Virtual Emergency Scenarios",
+    "authors": [
+      "Min-Hua Tsai",
+      "Sai-Keung Wong",
+      "Rohith Venkatakrishnan",
+      "Roshan Venkatakrishnan",
+      "Elizabeth Schlesener",
+      "Yu-Ting Chao",
+      "Shao-Kang Chune",
+      "Hong-Jhang Chen",
+      "Sabarish V. Babu"
+    ],
+    "session": "Affective XR",
+    "code": "PS31",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747527",
+    "affiliations": [
+      "National Yang Ming Chiao Tung University",
+      "University of Central Florida",
+      "Clemson University",
+      "Texas A&M University"
+    ]
+  },
+  {
+    "id": "1395",
+    "title": "Predictor-Dependent Reference-Frame Selection for Trajectory Forecasting under Redirected Walking",
+    "authors": [
+      "Peng-Hui Yuan",
+      "Sen-Zhe Xu",
+      "Qiang Tong",
+      "Jin-Feng Li",
+      "Ling-Long Zou",
+      "Er-Xia Luo",
+      "Fang-Lue Zhang",
+      "Song-Hai Zhang"
+    ],
+    "session": "Redirected Walking",
+    "code": "PS32",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00064",
+    "affiliations": [
+      "Beijing Information Science and Technology University",
+      "University of Science and Technology Beijing",
+      "Beijing University of Posts and Telecommunications",
+      "University of New South Wales",
+      "Tsinghua University"
+    ]
+  },
+  {
+    "id": "2040",
+    "title": "Global Mapping-Guided Redirected Walking for Continuous Locomotion in Irregular Spaces",
+    "authors": [
+      "Kui Huang",
+      "Sen-Zhe Xu",
+      "runyu Li",
+      "Fang-Lue Zhang",
+      "Yi-Jun Li",
+      "Song-Hai Zhang"
+    ],
+    "session": "Redirected Walking",
+    "code": "PS32",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00093",
+    "affiliations": [
+      "Tsinghua University",
+      "University of Science and Technology Beijing",
+      "School of Computer Science and Engineering, University of New South Wales",
+      "School of Computer Science and Engineering, Central South University"
+    ]
+  },
+  {
+    "id": "2041",
+    "title": "Coupled Redirected Walking for Socially Aligned Co-Located VR",
+    "authors": [
+      "Sen-Zhe Xu",
+      "Yi-Fan Zhao",
+      "Zi-Ming Zhu",
+      "Yi-Jun Li",
+      "Song-Hai Zhang",
+      "Xu-Cheng Yin"
+    ],
+    "session": "Redirected Walking",
+    "code": "PS32",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00094",
+    "affiliations": [
+      "University of Science and Technology Beijing",
+      "Tsinghua University",
+      "Central South University"
+    ]
+  },
+  {
+    "id": "TVCG-3595181",
+    "title": "Towards Walkable and Safe Areas: DRL-Based Redirected Walking Leveraging Spatial Walkability Entropy",
+    "authors": [
+      "Huiyu Li",
+      "Ying Ding",
+      "Yuang He",
+      "Linwei Fan",
+      "Xiang Xu"
+    ],
+    "session": "Redirected Walking",
+    "code": "PS32",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e2",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2025.3595181",
+    "affiliations": [
+      "Shandong University of Finance and Economics, Jinan, China"
+    ]
+  },
+  {
+    "id": "1273",
+    "title": "Do We Need to “Be There” to Say Goodbye? Disentangling Participatory Agency and Immersive Presence in Digital Farewells",
+    "authors": [
+      "Chan In Devin SIO",
+      "Alex Mann",
+      "Jia Qian Ming",
+      "Lik-Hang Lee"
+    ],
+    "session": "Social Impact",
+    "code": "PS33",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747483",
+    "affiliations": [
+      "The Hong Kong Polytechnic University"
+    ]
+  },
+  {
+    "id": "1661",
+    "title": "The Missing Link of XR: Empathy-Driven Reality for XR and Beyond",
+    "authors": [
+      "Yun Suen Pai",
+      "Tamil Selvan Gunasekaran",
+      "Jiashuo Cao",
+      "Kunal Gupta",
+      "Andreia Valente",
+      "Ken Jen Lee",
+      "Giulia Barbareschi",
+      "Kai Lukoff",
+      "Lingyuan Li",
+      "Ruofei Du",
+      "Fannie Liu",
+      "Jennifer Day",
+      "Tanner Person",
+      "Johann Wentzel",
+      "Misha Sra",
+      "Yuhang Zhao",
+      "Theophilus Teo",
+      "Elisabeth André",
+      "Mark Armstrong",
+      "Mark Billinghurst",
+      "Danielle Lottridge",
+      "Kinga Skierś",
+      "Erica Principe Cruz",
+      "Takuji Narumi",
+      "Anish Kundu",
+      "Kouta Minamizawa"
+    ],
+    "session": "Social Impact",
+    "code": "PS33",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00062",
+    "affiliations": [
+      "The University of Auckland,Keio University Graduate School of Media Design",
+      "The University of Auckland",
+      "University of Waterloo",
+      "University of Duisburg-Essen",
+      "Santa Clara University",
+      "Meta",
+      "Google XR Labs",
+      "JPMorganChase",
+      "Activision",
+      "Monash University",
+      "University of California",
+      "University of Wisconsin-Madison",
+      "Adelaide University",
+      "University of Augsburg",
+      "Keio University Graduate School of Media Design",
+      "Center for Transformational Play",
+      "The University of Tokyo"
+    ]
+  },
+  {
+    "id": "2161",
+    "title": "Harassment Isn’t Virtual When It Feels Real: Understanding Emotional Impact of Gendered Embodiment in VR",
+    "authors": [
+      "Jin Zhou",
+      "Jie Li",
+      "Abdallah El Ali",
+      "Bo Han",
+      "Songqing Chen"
+    ],
+    "session": "Social Impact",
+    "code": "PS33",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00086",
+    "affiliations": [
+      "George Mason University",
+      "MIT Media Lab",
+      "Utrecht University"
+    ]
+  },
+  {
+    "id": "TVCG-3699425",
+    "title": "Sharp Body, Sour Taste: Changing Taste Experiences through Cross-Modal Correspondence with the Bouba/Kiki Self-Avatar in VR",
+    "authors": [
+      "Yusuke Koseki",
+      "Kizashi Nakano",
+      "Yusuke Arikawa",
+      "Hideaki Kuzuoka",
+      "Takuji Narumi"
+    ],
+    "session": "Social Impact",
+    "code": "PS33",
+    "date": "2026-10-08",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2e3",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3699425",
+    "affiliations": [
+      "The University of Tokyo"
+    ]
+  },
+  {
+    "id": "1267",
+    "title": "SGMRS: Spherical Gaussian Guided Multi-resolution Sampling for Fast Foveated 360-degree Video Streaming",
+    "authors": [
+      "Jian Wu",
+      "Yichuan Liu",
+      "Qifei Xu",
+      "Binsheng Zhang",
+      "Xinda Liu",
+      "Xuehuai Shi",
+      "Runze Fan",
+      "Lili Wang"
+    ],
+    "session": "Panoramic Media",
+    "code": "PS34",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00018",
+    "affiliations": [
+      "Beihang University",
+      "School of Computer Science and Engineering, Beihang University",
+      "School of Information Science and Technology, Northwest University",
+      "Nanjing University of Posts and Telecommunications, School of Computer Science"
+    ]
+  },
+  {
+    "id": "1516",
+    "title": "Saliency-aware Foveated Sparse Volume Rendering",
+    "authors": [
+      "Jing Han",
+      "Yuhang Lu",
+      "Shixiong Xu",
+      "Yijun Feng",
+      "Zhiying Leng",
+      "Xiaohui Liang"
+    ],
+    "session": "Panoramic Media",
+    "code": "PS34",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00047",
+    "affiliations": [
+      "School of Computer Science and Engineering, Beihang University"
+    ]
+  },
+  {
+    "id": "1538",
+    "title": "A Multi-Layer System for Ultra-High-Resolution Static 360-Degree Telepresence",
+    "authors": [
+      "Jiapeng Chi",
+      "Gerd Bruder",
+      "Carsten Neumann",
+      "Carolina Cruz-Neira",
+      "Dirk Reiners"
+    ],
+    "session": "Panoramic Media",
+    "code": "PS34",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747540",
+    "affiliations": [
+      "University of Central Florida"
+    ]
+  },
+  {
+    "id": "2296",
+    "title": "Hear What You See: Depth-Aware Spatial Audio Rendering for Immersive Panoramic Video",
+    "authors": [
+      "Di Zhang",
+      "Ziyu Peng",
+      "Yinuo Du",
+      "Qi Wu",
+      "Long Ye"
+    ],
+    "session": "Panoramic Media",
+    "code": "PS34",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747538",
+    "affiliations": [
+      "School of Data Science and Intelligent Media, Communication University of China",
+      "IMT Atlantique"
+    ]
+  },
+  {
+    "id": "1180",
+    "title": "One Size Does Not Fit All: Personalized Cybersickness Forecasting with Asymmetric Few-Shot Meta-Learning",
+    "authors": [
+      "Nasim Ahmed",
+      "Peng Wu",
+      "Kaiming Huang",
+      "Tian Lan",
+      "Bin Li",
+      "Gang Tan",
+      "Mahdi Imani",
+      "Rifatul Islam"
+    ],
+    "session": "Cybersickness Prediction",
+    "code": "PS35",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00044",
+    "affiliations": [
+      "Kennesaw State University",
+      "Northeastern University",
+      "The Pennsylvania State University",
+      "George Washington University"
+    ]
+  },
+  {
+    "id": "1263",
+    "title": "Not Everyone Gets Sick the Same Way: Personalized Cybersickness Prediction via Bayesian Networks with Individual Susceptibility Modeling",
+    "authors": [
+      "Nasim Ahmed",
+      "Peng Wu",
+      "Kaiming Huang",
+      "Bin Li",
+      "Tian Lan",
+      "Gang Tan",
+      "Mahdi Imani",
+      "Rifatul Islam"
+    ],
+    "session": "Cybersickness Prediction",
+    "code": "PS35",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747533",
+    "affiliations": [
+      "Kennesaw State University",
+      "Northeastern University",
+      "The Pennsylvania State University",
+      "George Washington University"
+    ]
+  },
+  {
+    "id": "1352",
+    "title": "AegisVR: Leveraging Reinforcement Learning and LLMs for Personalized Cybersickness Mitigation and Reasoning in VR",
+    "authors": [
+      "Istiak Ahmed",
+      "Ripan Kumar Kundu",
+      "Khaza Anuarul Hoque"
+    ],
+    "session": "Cybersickness Prediction",
+    "code": "PS35",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00035",
+    "affiliations": [
+      "University of Missouri"
+    ]
+  },
+  {
+    "id": "2237",
+    "title": "Graph Anomaly Detection on Eye-Tracking for Cybersickness Assessment in Virtual Reality",
+    "authors": [
+      "Jyotirmay Nag Setu",
+      "Maryam Tabar",
+      "John Quarles"
+    ],
+    "session": "Cybersickness Prediction",
+    "code": "PS35",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00071",
+    "affiliations": [
+      "The University of Texas at San Antonio"
+    ]
+  },
+  {
+    "id": "1178",
+    "title": "Designing Spatial User Interfaces in Mixed Reality: A Systematic Literature Review",
+    "authors": [
+      "Xiaozhan Liang",
+      "Hu Yong",
+      "Chenyue Zheng",
+      "Yu Wang",
+      "Zixuan Mei",
+      "Diwen Liu"
+    ],
+    "session": "Spatial Interfaces",
+    "code": "PS36",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747509",
+    "affiliations": [
+      "Beijing Key Laboratory of Intelligent Creative Content Generation and Immersive Experience and the School of New Media Art and Design, Beihang University"
+    ]
+  },
+  {
+    "id": "1342",
+    "title": "An Evaluation of Spatial Window Switching Techniques for Mixed Reality Environments",
+    "authors": [
+      "Camille Dupré",
+      "Emmanuel Pietriga",
+      "Houssem Saidi",
+      "Caroline Appert"
+    ],
+    "session": "Spatial Interfaces",
+    "code": "PS36",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00021",
+    "affiliations": [
+      "Université Paris-Saclay, Inria",
+      "Université Paris-Saclay, CNRS, Inria",
+      "Berger-Levrault"
+    ]
+  },
+  {
+    "id": "1465",
+    "title": "User Preferences for UI Anchoring in XR: Effects of Task Mobility and Interface Properties",
+    "authors": [
+      "João Evangelista Belo",
+      "Sina Elahimanesh",
+      "Anna Feit"
+    ],
+    "session": "Spatial Interfaces",
+    "code": "PS36",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00020",
+    "affiliations": [
+      "Saarland University"
+    ]
+  },
+  {
+    "id": "TVCG-3683941",
+    "title": "Hybrid User Interfaces: Past, Present, and Future of Complementary Cross-Device Interaction in Mixed Reality",
+    "authors": [
+      "Sebastian Hubenschmid",
+      "Marc Satkowski",
+      "Johannes Zagermann",
+      "Julián Méndez",
+      "Niklas Elmqvist",
+      "Steven Feiner",
+      "Tiare Feuchtner",
+      "Jens Emil Grønbæk",
+      "Benjamin Lee",
+      "Dieter Schmalstieg",
+      "Raimund Dachselt",
+      "Harald Reiterer"
+    ],
+    "session": "Spatial Interfaces",
+    "code": "PS36",
+    "date": "2026-10-08",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-2f3",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3683941",
+    "affiliations": [
+      "University of Konstanz",
+      "Fraunhofer Institute for Process Engineering and Packaging IVV",
+      "TUD Dresden University of Technology",
+      "Aarhus University",
+      "Columbia University",
+      "University of Stuttgart",
+      "Graz University of Technology"
+    ]
+  },
+  {
+    "id": "1478",
+    "title": "Perceiving Compliance in Virtual Reality: Effects of Interaction Direction and Sensory Discrepancy on Visuo-Haptic Weighting",
+    "authors": [
+      "Taehyeong Jung",
+      "Jiwan Lee",
+      "Junwoo Kim",
+      "Seungmoon Choi"
+    ],
+    "session": "Multisensory Perception",
+    "code": "PS37",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747461",
+    "affiliations": [
+      "Pohang University of Science and Technology (POSTECH)"
+    ]
+  },
+  {
+    "id": "1709",
+    "title": "Exploring the Effects of Olfactory Cues and Ventilation on Teleportation-based Navigation in VR",
+    "authors": [
+      "Dongyun Han",
+      "Heecheol Kim",
+      "Siyeon Bak",
+      "Chang-Geun Song",
+      "Sun-Jeong Kim",
+      "Isaac Cho"
+    ],
+    "session": "Multisensory Perception",
+    "code": "PS37",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747407",
+    "affiliations": [
+      "Clemson University",
+      "Hallym University"
+    ]
+  },
+  {
+    "id": "1883",
+    "title": "Smelling the Way: Olfactory Modulation of Spatial Estimation and Path Integration in Virtual Reality",
+    "authors": [
+      "Siyeon Bak",
+      "So-Hui Kim",
+      "Junho Kim",
+      "Dongyun Han",
+      "Sun-Jeong Kim",
+      "Isaac Cho"
+    ],
+    "session": "Multisensory Perception",
+    "code": "PS37",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747424",
+    "affiliations": [
+      "Hallym University",
+      "Clemson University"
+    ]
+  },
+  {
+    "id": "1898",
+    "title": "Quantitative Analysis of Force Feedback-Based Stiffness Perception and Sensitivity in Device-Specific AR Environments: A Comparison of Meta Quest 3 and HoloLens 2",
+    "authors": [
+      "Hayeong Koo",
+      "Haein Shin",
+      "Myeongjin Kim"
+    ],
+    "session": "Multisensory Perception",
+    "code": "PS37",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00041",
+    "affiliations": [
+      "Chonnam National University",
+      "School of Electronics and Computer Engineering, Chonnam National University"
+    ]
+  },
+  {
+    "id": "1097",
+    "title": "Enhancing Electromagnetism Learning in Virtual Reality with an LLM-Prompted Pedagogical Agent Explaining Interactive Simulations",
+    "authors": [
+      "Xinyang Li",
+      "Pedro Acevedo",
+      "Christos Mousas"
+    ],
+    "session": "Pedagogical Agents",
+    "code": "PS38",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747486",
+    "affiliations": [
+      "School of Applied and Creative Computing, Purdue University",
+      "University of North Carolina Wilmington"
+    ]
+  },
+  {
+    "id": "1098",
+    "title": "Transforming Lecture Videos into LLM-Enhanced Immersive Learning Experiences",
+    "authors": [
+      "Angela Jimenez",
+      "Pedro Acevedo",
+      "Minsoo Choi",
+      "Dixuan Cui",
+      "Christos Mousas"
+    ],
+    "session": "Pedagogical Agents",
+    "code": "PS38",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747471",
+    "affiliations": [
+      "School of Applied and Creative Computing, Purdue University",
+      "University of North Carolina Wilmington",
+      "Oklahoma State University",
+      "Sam Houston State University"
+    ]
+  },
+  {
+    "id": "1425",
+    "title": "The Use of Pedagogical Agents in Virtual and Augmented Reality: A Scoping Review of Motivation through Self-Determination Theory",
+    "authors": [
+      "Ahmad Fouad",
+      "Hyeongil Nam",
+      "Kangsoo Kim"
+    ],
+    "session": "Pedagogical Agents",
+    "code": "PS38",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00028",
+    "affiliations": [
+      "University of Calgary",
+      "Hanyang University ERICA, University of Calgary"
+    ]
+  },
+  {
+    "id": "1570",
+    "title": "Student and Educator Perspectives on Embodied AI Agents in Education",
+    "authors": [
+      "Christina Charalambidou",
+      "Sophia Ppali",
+      "Marios Constantinides",
+      "Fotis Liarokapis"
+    ],
+    "session": "Pedagogical Agents",
+    "code": "PS38",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747450",
+    "affiliations": [
+      "CYENS Centre of Excellence"
+    ]
+  },
+  {
+    "id": "1056",
+    "title": "Challenges of Interactive Content Offloading for AR-enhanced Mobile Web Browsing",
+    "authors": [
+      "Mengfei Gao",
+      "Caroline Appert",
+      "Ludovic David",
+      "Emmanuel Pietriga"
+    ],
+    "session": "Hybrid Mobile Interfaces",
+    "code": "PS39",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747419",
+    "affiliations": [
+      "Université Paris-Saclay, CNRS, Inria"
+    ]
+  },
+  {
+    "id": "1313",
+    "title": "Modeling Across Realities (MAR): Extending Desktop 3D Modeling with Augmented Reality",
+    "authors": [
+      "Mucahit Gemici",
+      "Kyle Johnsen",
+      "Mayra Barrera Machuca",
+      "Anil Ufuk Batmaz"
+    ],
+    "session": "Hybrid Mobile Interfaces",
+    "code": "PS39",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747484",
+    "affiliations": [
+      "Concordia University",
+      "University of Georgia",
+      "University of Calgary"
+    ]
+  },
+  {
+    "id": "1557",
+    "title": "Phonaze: Gaze-Hover with Torso-Supported Phone Confirmation for Ergonomic Interaction in Supine Mixed Reality",
+    "authors": [
+      "Hyeongjun Kang",
+      "Jeonghyeon Kim",
+      "Jemin Lee",
+      "Donghee Lee",
+      "Seungwoo Woo",
+      "Jungsik Koo",
+      "Sunyoung SON",
+      "Byungwoo Cho",
+      "Jung-Hoon Ahn",
+      "Giwon Ku",
+      "Youngwon Kim"
+    ],
+    "session": "Hybrid Mobile Interfaces",
+    "code": "PS39",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00039",
+    "affiliations": [
+      "Kumoh National Institute of Technology",
+      "National Forensic Service",
+      "Gumi Electronics and Information Technology Research Institute",
+      "Korea Electronics Technology Institute"
+    ]
+  },
+  {
+    "id": "1751",
+    "title": "DuoZone: A User-Centric, LLM-Guided Mixed-Initiative XR Window Management System",
+    "authors": [
+      "Jing Qian",
+      "George Wang",
+      "Xiangyu Li",
+      "Yunge Wen",
+      "Guande Wu",
+      "Sonia Castelo Quispe",
+      "Fumeng Yang",
+      "Claudio Silva"
+    ],
+    "session": "Hybrid Mobile Interfaces",
+    "code": "PS39",
+    "date": "2026-10-09",
+    "time": "08:30–09:30",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3a3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747519",
+    "affiliations": [
+      "Tongji University",
+      "New York University",
+      "miHoYo",
+      "Amazon",
+      "University of Maryland"
+    ]
+  },
+  {
+    "id": "1102",
+    "title": "Who Are You in Virtual Reality? Suppressing Demographic Leakage via Progressive Adversarial Privacy",
+    "authors": [
+      "Nasim Ahmed",
+      "Rifatul Islam"
+    ],
+    "session": "XR Privacy",
+    "code": "PS40",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747531",
+    "affiliations": [
+      "Kennesaw State University"
+    ]
+  },
+  {
+    "id": "1250",
+    "title": "Privacy on Autopilot: Examining XR Assistant Autonomy and Its Influence on Privacy Awareness",
+    "authors": [
+      "Cory Ilo",
+      "Brendan David-John",
+      "Doug Bowman"
+    ],
+    "session": "XR Privacy",
+    "code": "PS40",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00090",
+    "affiliations": [
+      "Virginia Tech"
+    ]
+  },
+  {
+    "id": "1475",
+    "title": "Challenge-Response Virtual Reality User Authentication Using a Consumer-Grade EEG Headband",
+    "authors": [
+      "Abeer Awadallah",
+      "Chan Yeob Yeun",
+      "Mohamed Jamal Zemerly",
+      "Ibrahim Elfadel"
+    ],
+    "session": "XR Privacy",
+    "code": "PS40",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00087",
+    "affiliations": [
+      "College of Computing and Mathematical Sciences, Khalifa University"
+    ]
+  },
+  {
+    "id": "2067",
+    "title": "Right-to-Be-Forgotten: Machine Unlearning–Based Privacy Protection in Artificial Intelligence-Driven XR Systems",
+    "authors": [
+      "Ripan Kumar Kundu",
+      "Khaza Anuarul Hoque"
+    ],
+    "session": "XR Privacy",
+    "code": "PS40",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00036",
+    "affiliations": [
+      "University of Missouri-Columbia"
+    ]
+  },
+  {
+    "id": "1417",
+    "title": "Attention Drives Sickness in AR",
+    "authors": [
+      "Henry Kam",
+      "Niall Williams",
+      "Jeffrey Lubin",
+      "James Bergen",
+      "Mikhail Sizintsev",
+      "Qi Sun",
+      "Colin Groth"
+    ],
+    "session": "Cybersickness and Locomotion",
+    "code": "PS41",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747413",
+    "affiliations": [
+      "New York University",
+      "Columbia University",
+      "SRI International"
+    ]
+  },
+  {
+    "id": "1809",
+    "title": "NPR Locomotion: Improving Spatial Awareness and Cybersickness with Sketch-Like Continuous Transitions",
+    "authors": [
+      "Maryam Kameli",
+      "Koorosh Vaziri",
+      "Victoria Interrante"
+    ],
+    "session": "Cybersickness and Locomotion",
+    "code": "PS41",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747469",
+    "affiliations": [
+      "University of Minnesota"
+    ]
+  },
+  {
+    "id": "1896",
+    "title": "To Blur or Not to Blur? A Cybersickness Dataset with Real-Time Reduction Techniques",
+    "authors": [
+      "Purnata Saha",
+      "A E M Ridwan",
+      "Kael Anderson",
+      "Rifatul Islam",
+      "John Quarles"
+    ],
+    "session": "Cybersickness and Locomotion",
+    "code": "PS41",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747444",
+    "affiliations": [
+      "University of Texas at San Antonio",
+      "Kennesaw State University"
+    ]
+  },
+  {
+    "id": "1280",
+    "title": "Less is More: Step-Synchronized Mastoid Vibration for Comfort-Preserving Redirected Walking",
+    "authors": [
+      "Hyeonwoo Kook",
+      "Uijong Ju"
+    ],
+    "session": "Cybersickness and Locomotion",
+    "code": "PS41",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747481",
+    "affiliations": [
+      "Kyung Hee University"
+    ]
+  },
+  {
+    "id": "1016",
+    "title": "Dynamic, Static, or None? Virtual Magnification Loupe Designs for High Precision Tool Manipulation: A Dental Case Study",
+    "authors": [
+      "Mine Dastan",
+      "Elias David Walter",
+      "Michele Fiorentino",
+      "Ulrich Eck",
+      "Christian Diegritz",
+      "Falk Schwendicke",
+      "Michele Gattullo",
+      "Nassir Navab"
+    ],
+    "session": "Medical Procedures",
+    "code": "PS42",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00046",
+    "affiliations": [
+      "Polytechnic University of Bari",
+      "LMU University Hospital of Munich",
+      "Technical University of Munich"
+    ]
+  },
+  {
+    "id": "1520",
+    "title": "In Situ vs. Monitor-Based: Evaluating Augmented Reality for Ultrasound-Guided Peripheral Venous Catheter Insertion",
+    "authors": [
+      "Zakaria-Meziane Souadda",
+      "Alejandro Olivares",
+      "Yahia Zine",
+      "Simon Drouin"
+    ],
+    "session": "Medical Procedures",
+    "code": "PS42",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747499",
+    "affiliations": [
+      "École de technologie supérieure",
+      "SonarNurse VS"
+    ]
+  },
+  {
+    "id": "2145",
+    "title": "Visual Cue Interactions in AR-Guided Needle Insertion: A Prostate Biopsy-Inspired Phantom Study",
+    "authors": [
+      "Xinrui Zou",
+      "Mingxu Liu",
+      "Thomas Jones",
+      "Braden Millan",
+      "Sandeep Gurram",
+      "Peter A. Pinto",
+      "Raisa Freidlin",
+      "Alejandro Martin-Gomez"
+    ],
+    "session": "Medical Procedures",
+    "code": "PS42",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b3",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747446",
+    "affiliations": [
+      "Johns Hopkins University",
+      "National Institute of Biomedical Imaging and Bioengineering, NIH",
+      "National Cancer Institute, NIH",
+      "University of Arkansas"
+    ]
+  },
+  {
+    "id": "2163",
+    "title": "The Role of Mixed and Augmented Reality in Medical Visualization: Literature Review and A Context-Aware Taxonomy",
+    "authors": [
+      "Xinrui Zou",
+      "Mingxu Liu",
+      "Ruixing Liang",
+      "Hongchao Shu",
+      "Mathias Unberath",
+      "Alejandro Martin-Gomez"
+    ],
+    "session": "Medical Procedures",
+    "code": "PS42",
+    "date": "2026-10-09",
+    "time": "09:00–10:00",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3b3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00080",
+    "affiliations": [
+      "Johns Hopkins University",
+      "University of Arkansas"
+    ]
+  },
+  {
+    "id": "1359",
+    "title": "Believe It. Engage It.: A Mixed Reality Dataset of Trust and Engagement Under Attack",
+    "authors": [
+      "Nasim Ahmed",
+      "Md Mahedi Hassan",
+      "Peng Wu",
+      "Kaiming Huang",
+      "Mingyu Zhu",
+      "JoAnn Archer",
+      "John Kwasinski",
+      "Peyton S. Bailey",
+      "Jessyca Derby",
+      "Tian Lan",
+      "Bin Li",
+      "Gang Tan",
+      "Mahdi Imani",
+      "Rifatul Islam"
+    ],
+    "session": "XR Trust",
+    "code": "PS43",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00040",
+    "affiliations": [
+      "Kennesaw State University",
+      "Northeastern University",
+      "The Pennsylvania State University",
+      "Design Interactive, Inc.",
+      "George Washington University"
+    ]
+  },
+  {
+    "id": "1528",
+    "title": "CAESAR: Mixed Reality Search-and-Rescue Platform for Cognitive Attack Evaluation",
+    "authors": [
+      "Mingyu Zhu",
+      "Jiangong Chen",
+      "Yu Liu",
+      "Hillmer Chona",
+      "Zifan Zhou",
+      "Jianan Jiang",
+      "Jonathan Dodge",
+      "Feng Qian",
+      "Mahdi Imani",
+      "Tian Lan",
+      "Gang Tan",
+      "Bin Li"
+    ],
+    "session": "XR Trust",
+    "code": "PS43",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747514",
+    "affiliations": [
+      "The Pennsylvania State University",
+      "University of Southern California",
+      "Northeastern University",
+      "The George Washington University"
+    ]
+  },
+  {
+    "id": "1588",
+    "title": "Hidden Ethics in XR Research: A Five-Year Scoping Review of ISMAR",
+    "authors": [
+      "Mariachiara Tirinzoni",
+      "Marios Constantinides",
+      "Fotis Liarokapis"
+    ],
+    "session": "XR Trust",
+    "code": "PS43",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747420",
+    "affiliations": [
+      "XRSI Europe",
+      "CYENS Centre of Excellence"
+    ]
+  },
+  {
+    "id": "2093",
+    "title": "Robust Engagement Estimation in Mixed Reality Under Cognitive Attack",
+    "authors": [
+      "Peng Wu",
+      "Kaiming Huang",
+      "Mingyu Zhu",
+      "Zifan Zhou",
+      "Jianan Jiang",
+      "Nasim Ahmed",
+      "Md Mahedi Hassan",
+      "Shu Hong",
+      "Bin Li",
+      "Rifatul Islam",
+      "Tian Lan",
+      "Gang Tan",
+      "Mahdi Imani"
+    ],
+    "session": "XR Trust",
+    "code": "PS43",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747452",
+    "affiliations": [
+      "Northeastern University",
+      "The Pennsylvania State University",
+      "Kennesaw State University",
+      "George Washington University"
+    ]
+  },
+  {
+    "id": "1356",
+    "title": "Embodied Virtual Presenters in VR Advertising: Effects of Delivery Method and Message Type",
+    "authors": [
+      "Bogyeong Seo",
+      "Jaejoon Jeong",
+      "Gun Lee",
+      "Junyeong Kum",
+      "Myungho Lee",
+      "Seungwon Kim"
+    ],
+    "session": "Agents for Guidance and Persuasion",
+    "code": "PS44",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00084",
+    "affiliations": [
+      "Chonnam National University",
+      "Adelaide University",
+      "Pusan National University"
+    ]
+  },
+  {
+    "id": "1437",
+    "title": "Not All Pedestrians Are the Same: Effects of Real-World Pedestrian Visualization on Intent Recognition and Task Distraction",
+    "authors": [
+      "Junyeong Kum",
+      "Bogyeong Seo",
+      "Seungwon Kim",
+      "Myungho Lee"
+    ],
+    "session": "Agents for Guidance and Persuasion",
+    "code": "PS44",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747466",
+    "affiliations": [
+      "Pusan National University",
+      "Chonnam National University"
+    ]
+  },
+  {
+    "id": "1593",
+    "title": "How Self Embodiment and Agent Position Affect Safety-Conscious Behaviors and Performance in Guiding Peer Agents Across Traffic in VR",
+    "authors": [
+      "YunLing Liao",
+      "Sai-Keung Wong",
+      "Roshan Venkatakrishnan",
+      "Rohith Venkatakrishnan",
+      "Elizabeth Schlesener",
+      "Sabarish V. Babu"
+    ],
+    "session": "Agents for Guidance and Persuasion",
+    "code": "PS44",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747425",
+    "affiliations": [
+      "National Yang Ming Chiao Tung University",
+      "University of Central Florida",
+      "Clemson University",
+      "Texas A&M University"
+    ]
+  },
+  {
+    "id": "1683",
+    "title": "Inside the VRdrobe: How AI Agent Embodiment and Plurality Shape Persuasion in Virtual Outfit Selection",
+    "authors": [
+      "Giacomo Vallasciani",
+      "Pasquale Cascarano",
+      "Jacopo Meglioraldi",
+      "Davide Talevi",
+      "Riccardo Bovo",
+      "Daniele Giunchi",
+      "Gustavo Marfia"
+    ],
+    "session": "Agents for Guidance and Persuasion",
+    "code": "PS44",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00078",
+    "affiliations": [
+      "University of Bologna",
+      "University of Greenwich",
+      "University of Birmingham"
+    ]
+  },
+  {
+    "id": "1010",
+    "title": "Understanding Organizational Strategies Across Multimodal Artifacts in Immersive Computational Notebook",
+    "authors": [
+      "Sungwon In",
+      "Minju Baeck",
+      "Yalong Yang",
+      "Sang Ho Yoon",
+      "Woontack Woo",
+      "Mallesham Dasari"
+    ],
+    "session": "Immersive Analytics",
+    "code": "PS45",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c3",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747410",
+    "affiliations": [
+      "Kyung Hee University",
+      "KAIST",
+      "Georgia Tech.",
+      "Northeastern University"
+    ]
+  },
+  {
+    "id": "1574",
+    "title": "DP-LENS: A Hybrid AI-Assisted Density-Aware Lens for Occlusion Management in 3D Immersive Analytics",
+    "authors": [
+      "Nieyu Cao",
+      "Xian Wang",
+      "Lik Hang Lee"
+    ],
+    "session": "Immersive Analytics",
+    "code": "PS45",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c3",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3750988",
+    "affiliations": [
+      "The Hong Kong Polytechnic University"
+    ]
+  },
+  {
+    "id": "TVCG-3672314",
+    "title": "I Feel Like Iron Man”: Authoring, Exploring, and Presenting Data Visualizations in Immersive AR",
+    "authors": [
+      "Marcel Borowski",
+      "Peter W. S. Butcher",
+      "Shannon J. Jones",
+      "Panagiotis D. Ritsos",
+      "Clemens N. Klokmose",
+      "Niklas Elmqvist"
+    ],
+    "session": "Immersive Analytics",
+    "code": "PS45",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c3",
+    "type": "TVCG journal presentation",
+    "doi": "10.1109/tvcg.2026.3672314",
+    "affiliations": [
+      "Department of Computer Science, Aarhus University, Aarhus, Denmark",
+      "School of Computer Science and Engineering, Bangor University, Bangor, U.K."
+    ]
+  },
+  {
+    "id": "1421",
+    "title": "A Design Study on Voice-based Interaction for Immersive Network Visualization and Analysis",
+    "authors": [
+      "Sam Yu-Te Lee",
+      "Hsin-Ai Chen",
+      "Sarah Yuniar",
+      "David Bauer",
+      "Kwan-Liu Ma"
+    ],
+    "session": "Immersive Analytics",
+    "code": "PS45",
+    "date": "2026-10-09",
+    "time": "11:45–12:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3c3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00053",
+    "affiliations": [
+      "University of California"
+    ]
+  },
+  {
+    "id": "1456",
+    "title": "The Perceptual Cost of Passthrough: How Video See-Through HMDs Degrade Human Visual Perception of Acuity, Contrast, and Color",
+    "authors": [
+      "Jialin Wang",
+      "Songming Ping",
+      "Kemu Xu",
+      "Yue Li",
+      "Hai-Ning Liang"
+    ],
+    "session": "Passthrough Perception",
+    "code": "PS46",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00088",
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Academy of Artificial Intelligence and Advanced Technology, Xi'an Jiaotong-Liverpool University"
+    ]
+  },
+  {
+    "id": "1507",
+    "title": "Passthrough Rigidity: The Behavioral and Visuomotor Costs of Mediated Perception",
+    "authors": [
+      "Markus Solbach",
+      "Mohit Goyal",
+      "Sakar Khattar",
+      "Jayant Varma",
+      "Bjorn Vlaskamp",
+      "John K. Tsotsos",
+      "Konstantine Tsotsos"
+    ],
+    "session": "Passthrough Perception",
+    "code": "PS46",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747492",
+    "affiliations": [
+      "York University",
+      "Google, Inc."
+    ]
+  },
+  {
+    "id": "1806",
+    "title": "How Opacity and Background Affect Surface Contact Perception in Optical See-Through AR",
+    "authors": [
+      "Min Ni",
+      "Hsiang-Ting Chen",
+      "Gilles Coppin",
+      "Etienne Peillard"
+    ],
+    "session": "Passthrough Perception",
+    "code": "PS46",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747433",
+    "affiliations": [
+      "IMT Atlantique",
+      "School of Computer Science and Information Technology, Adelaide University",
+      "UMR CNRS 6285"
+    ]
+  },
+  {
+    "id": "1817",
+    "title": "When Registration Error Becomes Ambiguous: Behavioural Effects of Static Misalignment in Augmented Reality",
+    "authors": [
+      "Ziwen Lu",
+      "Kalila Shapiro",
+      "Ernst Kruijff",
+      "Anthony Steed",
+      "Simon Julier"
+    ],
+    "session": "Passthrough Perception",
+    "code": "PS46",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747516",
+    "affiliations": [
+      "University College London",
+      "Bonn-Rhein-Sieg University of Applied Sciences, and Simon Fraser University"
+    ]
+  },
+  {
+    "id": "1077",
+    "title": "Teleporting to Any Height: Comparative Evaluation of Steering-Free 3D Locomotion Techniques for Immersive VR",
+    "authors": [
+      "Spyros Vosinakis"
+    ],
+    "session": "VR Locomotion",
+    "code": "PS47",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00081",
+    "affiliations": [
+      "University of the Aegean"
+    ]
+  },
+  {
+    "id": "1096",
+    "title": "EMSWalker: Integrating Gait-Synchronized Electrical Muscle Stimulation for Seated Walking-in-Place in Virtual Reality",
+    "authors": [
+      "Juwon Um",
+      "Seongjun Kang",
+      "Bocheon Gim",
+      "Yumin Kang",
+      "Gwangbin Kim",
+      "Semoo Shin",
+      "Joseph DelPreto",
+      "Daniela Rus",
+      "SeungJun Kim"
+    ],
+    "session": "VR Locomotion",
+    "code": "PS47",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00043",
+    "affiliations": [
+      "GIST",
+      "MIT"
+    ]
+  },
+  {
+    "id": "1879",
+    "title": "A Low-Cost Prism-Based Module for Walking-in-Place Locomotion in Mobile VR with a Trajectory-Based Metric for Continuous Locomotion",
+    "authors": [
+      "Vinh-Thuyen Nguyen-Truong",
+      "Khanh-Duy Le"
+    ],
+    "session": "VR Locomotion",
+    "code": "PS47",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00038",
+    "affiliations": [
+      "John von Neumann Institute, University of Science, Vietnam National University",
+      "University of Science,Vietnam National University"
+    ]
+  },
+  {
+    "id": "2335",
+    "title": "Looking Around by Looking Around: Omnidirectional Gaze-based VR Viewport Control",
+    "authors": [
+      "Hock Siang Lee",
+      "Jinghui Hu",
+      "Florian Weidner",
+      "Haopeng Wang",
+      "Hans Gellersen"
+    ],
+    "session": "VR Locomotion",
+    "code": "PS47",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747500",
+    "affiliations": [
+      "Lancaster University",
+      "University of Glasgow"
+    ]
+  },
+  {
+    "id": "1934",
+    "title": "EgoBalanceFormer: Predicting Human Balance from Egocentric Pose and VR-Native Motion",
+    "authors": [
+      "Md Mushfiqur Azam",
+      "Nipa Anjum",
+      "John Quarles",
+      "Kevin Desai"
+    ],
+    "session": "Human Performance and Assessment",
+    "code": "PS48",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3748830",
+    "affiliations": [
+      "The University of Texas"
+    ]
+  },
+  {
+    "id": "2024",
+    "title": "BoredomVRoom: A TOVA-Inspired VR Task for Boredom Induction",
+    "authors": [
+      "Francesco Musolino",
+      "Lucie Wittig",
+      "Ke Li",
+      "Michele Fiorentino",
+      "Frank Steinicke"
+    ],
+    "session": "Human Performance and Assessment",
+    "code": "PS48",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00017",
+    "affiliations": [
+      "Polytechnic University of Bari",
+      "University of Hamburg"
+    ]
+  },
+  {
+    "id": "2251",
+    "title": "Toward Postural State Classification in Immersive VR with Multimodal data and Explainability Analysis",
+    "authors": [
+      "Nipa Anjum",
+      "Md Irfan Pavel",
+      "Robert Gonzalez",
+      "Kevin Desai",
+      "Alberto Cordova",
+      "M. Rasel Mahmud",
+      "John Quarles"
+    ],
+    "session": "Human Performance and Assessment",
+    "code": "PS48",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00085",
+    "affiliations": [
+      "University of Texas at San Antonio",
+      "Kennesaw State University"
+    ]
+  },
+  {
+    "id": "2254",
+    "title": "Towards the Threshold: A Fall-Risk Anchored Pareto Framework for Virtual Reality Gait Feedback Selection for Individuals with Multiple Sclerosis",
+    "authors": [
+      "Nafisa Anjum",
+      "John Quarles",
+      "M. Rasel Mahmud"
+    ],
+    "session": "Human Performance and Assessment",
+    "code": "PS48",
+    "date": "2026-10-09",
+    "time": "12:15–13:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3d3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00037",
+    "affiliations": [
+      "Kennesaw State University",
+      "University of Texas - San Antonio"
+    ]
+  },
+  {
+    "id": "1448",
+    "title": "How Physics Fidelity Shapes Perceived Plausibility in Mixed Reality: A Case Study of Bounce Behavior",
+    "authors": [
+      "Hyunsoo Kim",
+      "Jingyu Lee",
+      "Rajesh Balan",
+      "Youngki Lee"
+    ],
+    "session": "Object Physicality",
+    "code": "PS49",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747532",
+    "affiliations": [
+      "Seoul National University (SNU)",
+      "SNU",
+      "Singapore Management University"
+    ]
+  },
+  {
+    "id": "1625",
+    "title": "Modulating Perceived Affordances in Augmented Reality Through Object Physicality and Thermal Appearance",
+    "authors": [
+      "Yutaro Tanaka",
+      "Juri Yoneyama",
+      "LEBIGOT Nathalie",
+      "Guillaume Moreau",
+      "Gilles Coppin",
+      "Etienne Peillard"
+    ],
+    "session": "Object Physicality",
+    "code": "PS49",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747501",
+    "affiliations": [
+      "IMT Atlantique",
+      "Inria, Univ. Rennes, IRISA",
+      "Lab-STICC, UMR CNRS 6285"
+    ]
+  },
+  {
+    "id": "1632",
+    "title": "Grasping Real and Virtual Objects in AR: Study of Carry-Over Effects on Grasping Anticipatory Behavior",
+    "authors": [
+      "Juri Yoneyama",
+      "Etienne Peillard",
+      "Guillaume Moreau",
+      "Ferran Argelaguet Sanz"
+    ],
+    "session": "Object Physicality",
+    "code": "PS49",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747476",
+    "affiliations": [
+      "Inria, Univ. Rennes, CNRS, IRISA",
+      "IMT Atlantique"
+    ]
+  },
+  {
+    "id": "2258",
+    "title": "Effects of Virtual Hand Anthropomorphic Fidelity and Controller End-Effectors on a Near-Field Complex Dynamic Interception Task in VR",
+    "authors": [
+      "Mark Tolchinsky",
+      "Roshan Venkatakrishnan",
+      "Rohith Venkatakrishnan",
+      "Christopher Pagano",
+      "Andrew Robb",
+      "Sabarish V. Babu"
+    ],
+    "session": "Object Physicality",
+    "code": "PS49",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 1",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e1",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747503",
+    "affiliations": [
+      "Texas AM University",
+      "University of Central Florida",
+      "Clemson University"
+    ]
+  },
+  {
+    "id": "1168",
+    "title": "TeAPOT: Smartphone-Assisted Terrain-Aligned Geospatial Registration for Head-Mounted Mixed Reality in Outdoor Environments",
+    "authors": [
+      "Tania Krisanty",
+      "Victor Victor",
+      "Uwe Assmann",
+      "Stefan Gumhold"
+    ],
+    "session": "Adaptive and Personalized XR",
+    "code": "PS50",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747473",
+    "affiliations": [
+      "ScaDS.AI",
+      "Technische Universität"
+    ]
+  },
+  {
+    "id": "1344",
+    "title": "FlowAvatar: Real-Time Full-Body Avatars from Sparse Egocentric Inputs on Consumer XR Devices",
+    "authors": [
+      "Chenfeng Gao",
+      "Taeyoung Yeon",
+      "Sungheon Park",
+      "Vasco Xu",
+      "Anish Prabhu",
+      "Mar Gonzalez-Franco",
+      "Karan Ahuja"
+    ],
+    "session": "Adaptive and Personalized XR",
+    "code": "PS50",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00024",
+    "affiliations": [
+      "Northwestern University",
+      "University of Chicago",
+      "Google"
+    ]
+  },
+  {
+    "id": "2218",
+    "title": "User Profiling and Modeling in Extended Reality: A Scoping Review",
+    "authors": [
+      "Chuyang Zhang",
+      "Hyeongil Nam",
+      "Kangsoo Kim"
+    ],
+    "session": "Adaptive and Personalized XR",
+    "code": "PS50",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747544",
+    "affiliations": [
+      "University of Calgary",
+      "Hanyang University ERICA, University of Calgary"
+    ]
+  },
+  {
+    "id": "2200",
+    "title": "Exploring Object Recall in an Object-Rich AR Office Scene",
+    "authors": [
+      "Sangita Kunapuli",
+      "Shane Dirksen",
+      "Radha Kumaran",
+      "Yanxiu Jin",
+      "You-Jin Kim",
+      "Misha Sra",
+      "Tobias Höllerer"
+    ],
+    "session": "Adaptive and Personalized XR",
+    "code": "PS50",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Sezione 4+5",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e2",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747422",
+    "affiliations": [
+      "University of California",
+      "College of Engineering at the University of Nebraska-Lincoln"
+    ]
+  },
+  {
+    "id": "1558",
+    "title": "Beyond Score-Based Gamification: Designing Spatiotemporal and Musical Experiences for VR Neck Rehabilitation",
+    "authors": [
+      "David Perron",
+      "Pascal Spiegler",
+      "Haitham Abdel-Salam",
+      "Chanelle Montpetit",
+      "Gabriel Vigliensoni",
+      "Maryse Fortin",
+      "Yiming Xiao"
+    ],
+    "session": "Rehabilitation Screening",
+    "code": "PS51",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747449",
+    "affiliations": [
+      "Concordia University"
+    ]
+  },
+  {
+    "id": "1965",
+    "title": "VRScout for AD: An Immersive Virtual Reality System Towards Early Screening of Alzheimer’s Disease",
+    "authors": [
+      "Ding Ding",
+      "Hongjun Yao",
+      "Hao Yan",
+      "Jiateng Huang",
+      "Ruirui Zhang",
+      "Huaiqing Sun",
+      "Ting Wu",
+      "Yun Liu"
+    ],
+    "session": "Rehabilitation Screening",
+    "code": "PS51",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747520",
+    "affiliations": [
+      "Southeast University",
+      "The First Affiliated Hospital with Nanjing Medical University"
+    ]
+  },
+  {
+    "id": "2058",
+    "title": "StrokeLens XR: Clinician Perspectives on an AI-Enabled Immersive System for Early Stroke Assessment",
+    "authors": [
+      "David Ferrufino",
+      "Lauren Viado",
+      "Christiana Nardi",
+      "Dominic Gigliotti",
+      "Daniel Falcao",
+      "Rodrigo Spinola"
+    ],
+    "session": "Rehabilitation Screening",
+    "code": "PS51",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00023",
+    "affiliations": [
+      "Virginia Commonwealth University",
+      "VCU Health System"
+    ]
+  },
+  {
+    "id": "1881",
+    "title": "Evaluation of 3D Locomotion and Cybersickness Mitigation in Cycling-Based VR Exergames",
+    "authors": [
+      "Dominik Lange-Nawka",
+      "Elliott Wen",
+      "Burkhard Wünsche"
+    ],
+    "session": "Rehabilitation Screening",
+    "code": "PS51",
+    "date": "2026-10-09",
+    "time": "14:15–15:15",
+    "room": "Orione + Perseo",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3e3",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00065",
+    "affiliations": [
+      "School of Computer Science, University of Auckland"
+    ]
+  },
+  {
+    "id": "1030",
+    "title": "Magnification Lenses for Small-Scale Augmented Reality Instructions",
+    "authors": [
+      "Lucchas Ribeiro Skreinig",
+      "Denis Kalkofen",
+      "David Ritter",
+      "Peter Mohr",
+      "Markus Tatzgern",
+      "Dieter Schmalstieg",
+      "Ana Stanescu"
+    ],
+    "session": "Visual Cueing",
+    "code": "PS52",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00049",
+    "affiliations": [
+      "Graz University of Technology",
+      "Salzburg University of Applied Sciences",
+      "University of Stuttgart"
+    ]
+  },
+  {
+    "id": "1736",
+    "title": "Seeing Through the Surface: Evaluating Visualization Techniques for Depth Perception in Augmented Microscopy",
+    "authors": [
+      "Trishia El Chemaly",
+      "Wally Niu",
+      "Yunxin Fan",
+      "Yuxuan Wu",
+      "Fanrui Fu",
+      "Christoph Leuze",
+      "Brian Hargreaves",
+      "Bruce Daniel",
+      "Nikolas Blevins"
+    ],
+    "session": "Visual Cueing",
+    "code": "PS52",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747435",
+    "affiliations": [
+      "Stanford University"
+    ]
+  },
+  {
+    "id": "1737",
+    "title": "GAAC: Gaze-Aligned AR Cueing for Mitigating Inattentional Blindness",
+    "authors": [
+      "Li Sun",
+      "Bochao Zou",
+      "Chengbo He",
+      "Qingjie Meng",
+      "Junliang Xing",
+      "Huimin Ma"
+    ],
+    "session": "Visual Cueing",
+    "code": "PS52",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f1",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00042",
+    "affiliations": [
+      "University of Science and Technology",
+      "University of Toronto",
+      "Tsinghua University"
+    ]
+  },
+  {
+    "id": "2066",
+    "title": "Beyond the Black Patch: A Composable, Gaze-Contingent Framework for Simulating Central Vision Loss in XR",
+    "authors": [
+      "Parisa Ghasemi",
+      "Susan A. Primo",
+      "Carolyn Seepersad",
+      "Mohsen Moghaddam"
+    ],
+    "session": "Visual Cueing",
+    "code": "PS52",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Glasshaus",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f1",
+    "award": "Best Paper Honorable Mention",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747406",
+    "affiliations": [
+      "Georgia Institute of Technology",
+      "Emory University"
+    ]
+  },
+  {
+    "id": "1243",
+    "title": "Cognitive Performance During Display Switching in Optical See-Through Augmented Reality",
+    "authors": [
+      "Zubin Datta Choudhary",
+      "Lee Lisle",
+      "Ahinya Alwin",
+      "Gerd Bruder",
+      "Greg Welch"
+    ],
+    "session": "Viewpoint Transitions",
+    "code": "PS53",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f2",
+    "type": "ISMAR proceedings",
+    "doi": "10.1109/ismar70079.2026.00072",
+    "affiliations": [
+      "University of Central Florida",
+      "Virginia Tech"
+    ]
+  },
+  {
+    "id": "1615",
+    "title": "Between Places with Transitional Spaces: A Walkable WIM in Transitional Spaces for VR Navigation",
+    "authors": [
+      "Hilal Khalife",
+      "Daniel Zielasko",
+      "Benjamin Weyers"
+    ],
+    "session": "Viewpoint Transitions",
+    "code": "PS53",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747512",
+    "affiliations": [
+      "Trier University",
+      "Technical University of Denmark"
+    ]
+  },
+  {
+    "id": "1730",
+    "title": "Contextual Blocking Entities: Transformation of Guardian Boundaries in Virtual Reality",
+    "authors": [
+      "Sohyun Jang",
+      "Seongjun Kang",
+      "Juwon Um",
+      "Jeongju Park",
+      "SeungJun Kim"
+    ],
+    "session": "Viewpoint Transitions",
+    "code": "PS53",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747447",
+    "affiliations": [
+      "Gwangju Institute of Science and Technology"
+    ]
+  },
+  {
+    "id": "2142",
+    "title": "Transition Techniques for Externally-Guided Multi-Scale Viewpoint Changes",
+    "authors": [
+      "Matt Gottsacker",
+      "Mengyu Chen",
+      "David Saffo",
+      "Feiyu Lu",
+      "Benjamin Lee",
+      "Blair MacIntyre"
+    ],
+    "session": "Viewpoint Transitions",
+    "code": "PS53",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Sezione 2",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f2",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747411",
+    "affiliations": [
+      "JPMorganChase"
+    ]
+  },
+  {
+    "id": "1031",
+    "title": "In Sight of Insights: Virtual Representation of Boxing for Interactive Viewpoint in Tactical Analysis through 3D Human Motion Reconstruction",
+    "authors": [
+      "Tsung-Hsun Tsai",
+      "Ping-Hsuan Han",
+      "Kai Ting Wang",
+      "Sheng-Ho Chen",
+      "Min-Chun Hu",
+      "Wen-Hsin Chiu",
+      "Hung-Kuo Chu"
+    ],
+    "session": "XR Analytics and Measurement",
+    "code": "PS54",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747525",
+    "affiliations": [
+      "National Tsing Hua University",
+      "National Taipei University of Technology"
+    ]
+  },
+  {
+    "id": "1529",
+    "title": "Zero-Install WebXR for City-Scale Environmental AR: Deployment and Empirical Evaluation of Situated Comprehension",
+    "authors": [
+      "Ana Herruzo",
+      "Sai Praveen Kumar Salapu",
+      "Janki Patel",
+      "Alba Olive",
+      "Hemanth Sangaraju"
+    ],
+    "session": "XR Analytics and Measurement",
+    "code": "PS54",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747458",
+    "affiliations": [
+      "Arizona State University"
+    ]
+  },
+  {
+    "id": "1611",
+    "title": "Collaborative Immersive Analytics: A Systematic Review",
+    "authors": [
+      "Huyen Nguyen"
+    ],
+    "session": "XR Analytics and Measurement",
+    "code": "PS54",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747518",
+    "affiliations": [
+      "Université Paris-Saclay, CNRS, LISN"
+    ]
+  },
+  {
+    "id": "2289",
+    "title": "From Motion to Meaning: A Systematic Review of Motion-Tracking Measures in XR-Based Experimental Psychology",
+    "authors": [
+      "M. M. Rushadul Mannan",
+      "Mark Miller"
+    ],
+    "session": "XR Analytics and Measurement",
+    "code": "PS54",
+    "date": "2026-10-09",
+    "time": "14:45–15:45",
+    "room": "Cigno + Auriga",
+    "url": "https://www.ieeeismar.net/2026/papers/#session-paper-3f3",
+    "type": "TVCG special issue",
+    "doi": "10.1109/tvcg.2026.3747488",
+    "affiliations": [
+      "Illinois Institute of Technology"
+    ]
+  }
+]
